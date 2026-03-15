@@ -1,0 +1,74 @@
+[
+  {
+    "id": "1",
+    "name": "UBS Product Catalog 2026",
+    "description": "Comprehensive catalog of all RF/Microwave products, components, and solutions from Unique Broadband Systems. Includes specifications, applications, and ordering information.",
+    "category": "Product Catalogs",
+    "filename": "UBS-Product-Catalog-2026.pdf",
+    "size": 2097152,
+    "uploadedAt": "2026-01-15T10:30:00.000Z"
+  },
+  {
+    "id": "2",
+    "name": "Waveguide Components Datasheet",
+    "description": "Technical specifications and performance characteristics for all waveguide products including couplers, filters, and transitions.",
+    "category": "Technical Datasheets",
+    "filename": "Waveguide-Components-Datasheet.pdf",
+    "size": 1572864,
+    "uploadedAt": "2026-01-14T14:20:00.000Z"
+  },
+  {
+    "id": "3",
+    "name": "High Power Amplifier Systems",
+    "description": "Detailed technical specifications for indoor and outdoor solid-state power amplifier systems for Ku, X, and C-band applications.",
+    "category": "Technical Datasheets",
+    "filename": "HPA-Systems-Specification.pdf",
+    "size": 1835008,
+    "uploadedAt": "2026-01-12T09:15:00.000Z"
+  },
+  {
+    "id": "4",
+    "name": "RF Amplifier Design Guide",
+    "description": "Comprehensive design guide for implementing and integrating UBS RF amplifier modules in various applications.",
+    "category": "Brochures",
+    "filename": "RF-Amplifier-Design-Guide.pdf",
+    "size": 2621440,
+    "uploadedAt": "2026-01-10T11:45:00.000Z"
+  },
+  {
+    "id": "5",
+    "name": "3D CAD Models - Waveguides",
+    "description": "STEP and DXF format CAD models for all standard waveguide components. Compatible with SolidWorks, AutoCAD, and other CAD software.",
+    "category": "CAD & 3D Models",
+    "filename": "Waveguide-CAD-Models.zip",
+    "size": 5242880,
+    "uploadedAt": "2026-01-08T16:30:00.000Z"
+  },
+  {
+    "id": "6",
+    "name": "SATCOM System Integration Guide",
+    "description": "Complete guide for integrating Unique Broadband Systems components into SATCOM applications and earth station installations.",
+    "category": "Case Studies",
+    "filename": "SATCOM-Integration-Guide.pdf",
+    "size": 1966080,
+    "uploadedAt": "2026-01-05T13:00:00.000Z"
+  },
+  {
+    "id": "7",
+    "name": "Manufacturing Quality Assurance",
+    "description": "ISO 9001:2015 quality assurance procedures and documentation standards used in UBS manufacturing processes.",
+    "category": "Other",
+    "filename": "Quality-Assurance-Manual.pdf",
+    "size": 1310720,
+    "uploadedAt": "2025-12-28T10:20:00.000Z"
+  },
+  {
+    "id": "8",
+    "name": "RF Measurement Tools Software",
+    "description": "Utility software for calculating RF transmission line parameters, impedance matching, and filter design.",
+    "category": "Software & Tools",
+    "filename": "RF-Tools-Suite-v2.1.zip",
+    "size": 15728640,
+    "uploadedAt": "2025-12-20T08:45:00.000Z"
+  }
+]

@@ -1,0 +1,1397 @@
+[
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Waveguide Spacers and Shims",
+    "slug": "waveguide-spacers-shims",
+    "seriesNo": "108",
+    "description": "",
+    "partNumberPrefix": "108",
+    "sku": "108",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "34dcd611-f451-476f-9c6f-2d6bcefa5aac",
+    "createdAt": "2026-01-18T17:51:26.361Z",
+    "updatedAt": "2026-01-18T17:51:26.361Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Flanges",
+    "slug": "flanges",
+    "seriesNo": "109",
+    "description": "",
+    "partNumberPrefix": "109",
+    "sku": "109",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "18d85040-02f9-4017-8bce-47c1142ce644",
+    "createdAt": "2026-01-18T17:51:26.362Z",
+    "updatedAt": "2026-01-18T17:51:26.362Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Hardware Kits",
+    "slug": "hardware-kits",
+    "seriesNo": "110",
+    "description": "",
+    "partNumberPrefix": "110",
+    "sku": "110",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "958d5d07-b691-4641-95db-defe7ad0a057",
+    "createdAt": "2026-01-18T17:51:26.363Z",
+    "updatedAt": "2026-01-18T17:51:26.363Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Rectangular Waveguide",
+    "slug": "rectangular-waveguide",
+    "seriesNo": "111",
+    "description": "",
+    "partNumberPrefix": "111",
+    "sku": "111",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "ead14707-7a00-469d-aeb2-5f85321dcccf",
+    "createdAt": "2026-01-18T17:51:26.365Z",
+    "updatedAt": "2026-01-18T17:51:26.365Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Twist (with Flanges)",
+    "slug": "twist-with-flanges",
+    "seriesNo": "112",
+    "description": "",
+    "partNumberPrefix": "112",
+    "sku": "112",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "f059ee9b-cdf8-448b-ba64-b59f71fe4675",
+    "createdAt": "2026-01-18T17:51:26.366Z",
+    "updatedAt": "2026-01-18T17:51:26.366Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Transitions (Flanged)",
+    "slug": "transitions-flanged",
+    "seriesNo": "113",
+    "description": "",
+    "partNumberPrefix": "113",
+    "sku": "113",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "9aafaecb-839c-45a5-8c7a-d6faa5b0cc62",
+    "createdAt": "2026-01-18T17:51:26.367Z",
+    "updatedAt": "2026-01-18T17:51:26.367Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Shorting Plates",
+    "slug": "shorting-plates",
+    "seriesNo": "114",
+    "description": "",
+    "partNumberPrefix": "114",
+    "sku": "114",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "a1415969-3022-4ac2-a2a9-cd64992b2781",
+    "createdAt": "2026-01-18T17:51:26.368Z",
+    "updatedAt": "2026-01-18T17:51:26.368Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Pressure Window",
+    "slug": "pressure-window",
+    "seriesNo": "115",
+    "description": "",
+    "partNumberPrefix": "115",
+    "sku": "115",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "5f2fa02e-a76c-4271-b488-6657c07168c5",
+    "createdAt": "2026-01-18T17:51:26.369Z",
+    "updatedAt": "2026-01-18T17:51:26.369Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Pressure Inserter",
+    "slug": "pressure-inserter",
+    "seriesNo": "116",
+    "description": "",
+    "partNumberPrefix": "116",
+    "sku": "116",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "82490362-3bc8-4a20-bf75-1b621f5b581b",
+    "createdAt": "2026-01-18T17:51:26.370Z",
+    "updatedAt": "2026-01-18T17:51:26.370Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Brackets, Hangers Flange Hardware Kits",
+    "slug": "brackets-hangers-hardware",
+    "seriesNo": "117",
+    "description": "",
+    "partNumberPrefix": "117",
+    "sku": "117",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "b9e226fd-247d-4966-ab9b-2944d90a3d0d",
+    "createdAt": "2026-01-18T17:51:26.371Z",
+    "updatedAt": "2026-01-18T17:51:26.371Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Twistable Flexible",
+    "slug": "twistable-flexible",
+    "seriesNo": "118",
+    "description": "",
+    "partNumberPrefix": "118",
+    "sku": "118",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "2d6bed01-fb1f-45b9-8298-721ba9769fe2",
+    "createdAt": "2026-01-18T17:51:26.372Z",
+    "updatedAt": "2026-01-18T17:51:26.372Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Step Twist",
+    "slug": "step-twist",
+    "seriesNo": "119",
+    "description": "",
+    "partNumberPrefix": "119",
+    "sku": "119",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "cf3ec115-5801-4f9f-af0a-a9a52d7bc0bf",
+    "createdAt": "2026-01-18T17:51:26.373Z",
+    "updatedAt": "2026-01-18T17:51:26.373Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Adapter (Waveguide to Coax)",
+    "slug": "adapter-waveguide-coax",
+    "seriesNo": "121",
+    "description": "",
+    "partNumberPrefix": "121",
+    "sku": "121",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "b41f3064-b09f-4f55-9a7c-fae2da23ad69",
+    "createdAt": "2026-01-18T17:51:26.374Z",
+    "updatedAt": "2026-01-18T17:51:26.374Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (Low Power / Precision)",
+    "slug": "termination-low-power-precision",
+    "seriesNo": "131",
+    "description": "",
+    "partNumberPrefix": "131",
+    "sku": "131",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "df5af27d-c9f8-480b-848f-c158b1cd5352",
+    "createdAt": "2026-01-18T17:51:26.375Z",
+    "updatedAt": "2026-01-18T17:51:26.375Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (Low Power)",
+    "slug": "termination-low-power",
+    "seriesNo": "132",
+    "description": "",
+    "partNumberPrefix": "132",
+    "sku": "132",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "e8c1f170-5cf8-4449-b756-39a1faab6e97",
+    "createdAt": "2026-01-18T17:51:26.376Z",
+    "updatedAt": "2026-01-18T17:51:26.376Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (Low Power Short Length)",
+    "slug": "termination-low-power-short",
+    "seriesNo": "133",
+    "description": "",
+    "partNumberPrefix": "133",
+    "sku": "133",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "31e6a5ab-16df-4d33-9dbd-0c6eb788fd92",
+    "createdAt": "2026-01-18T17:51:26.377Z",
+    "updatedAt": "2026-01-18T17:51:26.377Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (Medium Power)",
+    "slug": "termination-medium-power",
+    "seriesNo": "134",
+    "description": "",
+    "partNumberPrefix": "134",
+    "sku": "134",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "37ca3cdd-a865-4053-9b0e-9977ec86ac69",
+    "createdAt": "2026-01-18T17:51:26.378Z",
+    "updatedAt": "2026-01-18T17:51:26.378Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (Medium Power Short Length)",
+    "slug": "termination-medium-power-short",
+    "seriesNo": "135",
+    "description": "",
+    "partNumberPrefix": "135",
+    "sku": "135",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "b6946953-c56b-4e61-85fe-30a5882a1daa",
+    "createdAt": "2026-01-18T17:51:26.379Z",
+    "updatedAt": "2026-01-18T17:51:26.379Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (High Power)",
+    "slug": "termination-high-power",
+    "seriesNo": "136",
+    "description": "",
+    "partNumberPrefix": "136",
+    "sku": "136",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "b853ed29-b9de-47af-ac63-089d62ef0125",
+    "createdAt": "2026-01-18T17:51:26.380Z",
+    "updatedAt": "2026-01-18T17:51:26.380Z"
+  },
+  {
+    "categoryId": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "name": "Termination (RAM)",
+    "slug": "termination-ram",
+    "seriesNo": "137",
+    "description": "",
+    "partNumberPrefix": "137",
+    "sku": "137",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "b5661d35-c0c4-42a7-a554-2e6617b1d4fd",
+    "createdAt": "2026-01-18T17:51:26.381Z",
+    "updatedAt": "2026-01-18T17:51:26.381Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Broadwall Directional Coupler",
+    "slug": "broadwall-directional-coupler",
+    "seriesNo": "141",
+    "description": "",
+    "partNumberPrefix": "141",
+    "sku": "141",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "cc5712fd-177b-4f88-a74b-c7b324c16b07",
+    "createdAt": "2026-01-18T17:51:26.384Z",
+    "updatedAt": "2026-01-18T17:51:26.384Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Dual Broadwall Directional Coupler",
+    "slug": "dual-broadwall-directional-coupler",
+    "seriesNo": "142",
+    "description": "",
+    "partNumberPrefix": "142",
+    "sku": "142",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "25992e83-5d13-40dc-9933-eee7d8807992",
+    "createdAt": "2026-01-18T17:51:26.385Z",
+    "updatedAt": "2026-01-18T17:51:26.385Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Broadwall Directional Coupler",
+    "slug": "broadwall-directional-coupler-alt",
+    "seriesNo": "143",
+    "description": "",
+    "partNumberPrefix": "143",
+    "sku": "143",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "afb1175a-e249-4d84-8328-8856b6943bcc",
+    "createdAt": "2026-01-18T17:51:26.387Z",
+    "updatedAt": "2026-01-18T17:51:26.387Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Dual Broadwall Direction Coupler",
+    "slug": "dual-broadwall-direction-coupler",
+    "seriesNo": "144",
+    "description": "",
+    "partNumberPrefix": "144",
+    "sku": "144",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "06f34170-760e-4330-92ac-1cfbe4923753",
+    "createdAt": "2026-01-18T17:51:26.389Z",
+    "updatedAt": "2026-01-18T17:51:26.389Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Cross Guide Coupler",
+    "slug": "cross-guide-coupler",
+    "seriesNo": "145",
+    "description": "",
+    "partNumberPrefix": "145",
+    "sku": "145",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "ada64183-a7c9-4115-9634-0f843f8fc119",
+    "createdAt": "2026-01-18T17:51:26.391Z",
+    "updatedAt": "2026-01-18T17:51:26.391Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Magic Tee",
+    "slug": "magic-tee",
+    "seriesNo": "146",
+    "description": "",
+    "partNumberPrefix": "146",
+    "sku": "146",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "1fcbb6d3-7d40-45b1-a41f-68cf7cbda33a",
+    "createdAt": "2026-01-18T17:51:26.392Z",
+    "updatedAt": "2026-01-18T17:51:26.392Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Loop Coupler",
+    "slug": "loop-coupler",
+    "seriesNo": "147",
+    "description": "",
+    "partNumberPrefix": "147",
+    "sku": "147",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "f7057cfb-57a7-4b5d-bceb-f295efe1fa11",
+    "createdAt": "2026-01-18T17:51:26.393Z",
+    "updatedAt": "2026-01-18T17:51:26.393Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Power Samplers",
+    "slug": "power-samplers",
+    "seriesNo": "148",
+    "description": "",
+    "partNumberPrefix": "148",
+    "sku": "148",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "f562516c-8da5-4d96-af03-8e1548d5bed7",
+    "createdAt": "2026-01-18T17:51:26.394Z",
+    "updatedAt": "2026-01-18T17:51:26.394Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Quadrature Hybrid, 3dB",
+    "slug": "quadrature-hybrid-3db",
+    "seriesNo": "149",
+    "description": "",
+    "partNumberPrefix": "149",
+    "sku": "149",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "7d79b0a4-2336-4970-bfd8-90bc7a2e7a99",
+    "createdAt": "2026-01-18T17:51:26.395Z",
+    "updatedAt": "2026-01-18T17:51:26.395Z"
+  },
+  {
+    "categoryId": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "name": "Dual Cross Guide Coupler",
+    "slug": "dual-cross-guide-coupler",
+    "seriesNo": "150",
+    "description": "",
+    "partNumberPrefix": "150",
+    "sku": "150",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "2c8678bd-5436-468c-a9c1-5290d29d7e76",
+    "createdAt": "2026-01-18T17:51:26.396Z",
+    "updatedAt": "2026-01-18T17:51:26.396Z"
+  },
+  {
+    "categoryId": "0e26faa9-f2dd-4918-bea8-16f4331f4b02",
+    "name": "Quadrature Hybrid, 3dB",
+    "slug": "quadrature-hybrid-3db",
+    "seriesNo": "149",
+    "description": "",
+    "partNumberPrefix": "149",
+    "sku": "149",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "45053445-8da6-486c-9b15-3fe68e6504ee",
+    "createdAt": "2026-01-18T17:51:26.399Z",
+    "updatedAt": "2026-01-18T17:51:26.399Z"
+  },
+  {
+    "categoryId": "0e26faa9-f2dd-4918-bea8-16f4331f4b02",
+    "name": "Magic Tee",
+    "slug": "magic-tee",
+    "seriesNo": "146",
+    "description": "",
+    "partNumberPrefix": "146",
+    "sku": "146",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "4e2c0913-8e3b-4116-9a1d-8c7a1f46a7e6",
+    "createdAt": "2026-01-18T17:51:26.400Z",
+    "updatedAt": "2026-01-18T17:51:26.400Z"
+  },
+  {
+    "categoryId": "0e26faa9-f2dd-4918-bea8-16f4331f4b02",
+    "name": "Hybrid Waveguide L-Band",
+    "slug": "hybrid-waveguide-l-band",
+    "seriesNo": "",
+    "description": "",
+    "partNumberPrefix": "",
+    "sku": "",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "b805e821-40fe-4d1a-b81d-a8bc49504021",
+    "createdAt": "2026-01-18T17:51:26.403Z",
+    "updatedAt": "2026-01-18T17:51:26.403Z"
+  },
+  {
+    "categoryId": "0e26faa9-f2dd-4918-bea8-16f4331f4b02",
+    "name": "Power Divider",
+    "slug": "power-divider",
+    "seriesNo": "",
+    "description": "",
+    "partNumberPrefix": "",
+    "sku": "",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "af60d3c4-e15c-43d7-ae1c-6c4b44a18da7",
+    "createdAt": "2026-01-18T17:51:26.404Z",
+    "updatedAt": "2026-01-18T17:51:26.404Z"
+  },
+  {
+    "categoryId": "0e26faa9-f2dd-4918-bea8-16f4331f4b02",
+    "name": "Non Isolated Combiner",
+    "slug": "non-isolated-combiner",
+    "seriesNo": "",
+    "description": "",
+    "partNumberPrefix": "",
+    "sku": "",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "ccce1393-94c8-4d51-975c-9f1cbdda3566",
+    "createdAt": "2026-01-18T17:51:26.405Z",
+    "updatedAt": "2026-01-18T17:51:26.405Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (Low Power / Precision)",
+    "slug": "termination-low-power-precision",
+    "seriesNo": "131",
+    "description": "",
+    "partNumberPrefix": "131",
+    "sku": "131",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "31506ec9-8d20-46af-89e5-7328a41f3264",
+    "createdAt": "2026-01-18T17:51:26.407Z",
+    "updatedAt": "2026-01-18T17:51:26.407Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (Low Power)",
+    "slug": "termination-low-power",
+    "seriesNo": "132",
+    "description": "",
+    "partNumberPrefix": "132",
+    "sku": "132",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "ee260e0c-3e9f-41df-9f41-3694aac77465",
+    "createdAt": "2026-01-18T17:51:26.408Z",
+    "updatedAt": "2026-01-18T17:51:26.408Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (Low Power Short Length)",
+    "slug": "termination-low-power-short",
+    "seriesNo": "133",
+    "description": "",
+    "partNumberPrefix": "133",
+    "sku": "133",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "ed595ff3-103f-4dfb-8402-23575f4546b9",
+    "createdAt": "2026-01-18T17:51:26.409Z",
+    "updatedAt": "2026-01-18T17:51:26.409Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (Medium Power)",
+    "slug": "termination-medium-power",
+    "seriesNo": "134",
+    "description": "",
+    "partNumberPrefix": "134",
+    "sku": "134",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "556ae73a-4cc7-425e-a6bd-8412656585d3",
+    "createdAt": "2026-01-18T17:51:26.410Z",
+    "updatedAt": "2026-01-18T17:51:26.410Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (Medium Power Short Length)",
+    "slug": "termination-medium-power-short",
+    "seriesNo": "135",
+    "description": "",
+    "partNumberPrefix": "135",
+    "sku": "135",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "cef9a446-df69-411f-a8d6-c5adfba4a833",
+    "createdAt": "2026-01-18T17:51:26.411Z",
+    "updatedAt": "2026-01-18T17:51:26.411Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (High Power)",
+    "slug": "termination-high-power",
+    "seriesNo": "136",
+    "description": "",
+    "partNumberPrefix": "136",
+    "sku": "136",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "0ba737b3-7dd2-498f-a9ef-510a83eac6b1",
+    "createdAt": "2026-01-18T17:51:26.412Z",
+    "updatedAt": "2026-01-18T17:51:26.412Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Termination (RAM)",
+    "slug": "termination-ram",
+    "seriesNo": "137",
+    "description": "",
+    "partNumberPrefix": "137",
+    "sku": "137",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "88489139-e10b-4ec3-8fc8-551709e7952c",
+    "createdAt": "2026-01-18T17:51:26.413Z",
+    "updatedAt": "2026-01-18T17:51:26.413Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Silica Carbide Termination",
+    "slug": "silica-carbide",
+    "seriesNo": "",
+    "description": "",
+    "partNumberPrefix": "",
+    "sku": "",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "6de1e3aa-8a64-4170-b2ce-5d7f2d6a49c1",
+    "createdAt": "2026-01-18T17:51:26.414Z",
+    "updatedAt": "2026-01-18T17:51:26.414Z"
+  },
+  {
+    "categoryId": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "name": "Liquid Cooled Termination",
+    "slug": "liquid-cooled",
+    "seriesNo": "",
+    "description": "",
+    "partNumberPrefix": "",
+    "sku": "",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "4005f860-5e4e-4f94-b813-8cf9a59b4845",
+    "createdAt": "2026-01-18T17:51:26.415Z",
+    "updatedAt": "2026-01-18T17:51:26.415Z"
+  },
+  {
+    "categoryId": "8856bc67-80c6-469d-86ec-1954fb9f2331",
+    "name": "Arc Detectors",
+    "slug": "arc-detectors",
+    "seriesNo": "180",
+    "description": "",
+    "partNumberPrefix": "180",
+    "sku": "180",
+    "images": [],
+    "pricingEnabled": false,
+    "configuration": {
+      "wgSizes": [
+        "WR90/WG16"
+      ],
+      "materials": [
+        "ALUMINUM"
+      ],
+      "geometries": [
+        "COVER"
+      ],
+      "finishes": [
+        "NICKEL"
+      ],
+      "paints": [
+        "NONE"
+      ]
+    },
+    "id": "92d35269-675c-4f70-8209-31d526049366",
+    "createdAt": "2026-01-18T17:51:26.417Z",
+    "updatedAt": "2026-01-18T17:51:26.417Z"
+  }
+]

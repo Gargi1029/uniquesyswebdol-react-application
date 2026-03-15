@@ -1,0 +1,42 @@
+{
+  "companyName": "Unique Broadband Systems",
+  "tagline": "A DOL Technologies Inc. Company",
+  "description": "Unique Broadband Systems a DOL Technologies Inc. Company (or UBS) is a Canadian multinational, privately owned and operated company that specializes in design and manufacturing of complete digital transmission systems as well as individual components for digital audio and video broadcasting.",
+  "history": "Since 1990, UBS has been designing and manufacturing high-power, solid-state RF amplifiers along with digital microwave radios & modulator systems for worldwide markets. We have developed in-house expertise in the fields of broadcast digital transmission, digital/analogue modulation, transmitters, satellite communication, power amplifiers and receivers.",
+  "mission": "To be a global supplier of world-class RF/Microwave solutions supporting commercial and defense industries.",
+  "strengths": [
+    "Broadcast",
+    "Instrumentation & Scientific",
+    "Military (TACAN)/Radar",
+    "SATCOM"
+  ],
+  "focusAreas": [
+    "GaN / GaAs / LDMOS-based high power indoor and outdoor amplifier systems",
+    "Solid state amplifier modules",
+    "Satellite/ Terrestrial SFN & MFN Solution",
+    "Adaptive pre correction for power amplifier linearization",
+    "Digital Modulation solution for all key international standards",
+    "Passives components including waveguide, Couplers, filters",
+    "Military RF and Calibration equipments (TACAN (IFF) and UHF Amplifier)",
+    "Mobile digital television and radio broadcasting equipments"
+  ],
+  "standards": [
+    "ISO9001 Quality Assurance Program",
+    "Safety standard: IEC60950",
+    "EMI/EMC standard: MIL-STD-461E",
+    "Operating Shock & Vibration: Mil-Std-810F",
+    "European Standard ETSI EN 300 753",
+    "Acceptability Standard IPC-A-610",
+    "Phase Noise specification: IESS 308/309"
+  ],
+  "certifications": [
+    {
+      "name": "ISO 9001:2015",
+      "description": "Quality Management System"
+    },
+    {
+      "name": "ITAR Registered",
+      "description": "Defense Industry Compliance"
+    }
+  ]
+}

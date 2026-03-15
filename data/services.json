@@ -1,0 +1,108 @@
+[
+  {
+    "id": "1",
+    "title": "Custom Enclosure & Rack Design",
+    "description": "Critical for protecting and optimizing sensitive equipment within challenging environments. We focus on addressing thermal management, electromagnetic compatibility (EMC), and mechanical integrity.",
+    "features": [
+      "High-Density Configurations optimized for maximizing equipment density",
+      "Advanced Thermal Management for efficient heat dissipation",
+      "Vibration mitigation using robust designs",
+      "EMC/EMI Shielding for signal integrity",
+      "Remote Monitoring Integration"
+    ],
+    "icon": "Server",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Cellular Network Edge Racks & Enclosures",
+    "description": "Optimized solutions for cellular network infrastructure with advanced thermal and environmental protection.",
+    "features": [
+      "Liquid cooling integration available",
+      "Withstand harsh environmental conditions",
+      "Long-term reliability design",
+      "Seamless network management integration"
+    ],
+    "icon": "ThermometerSun",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Satellite and Ground Station Enclosures",
+    "description": "RF shielding meeting stringent requirements for signal security and regulatory compliance.",
+    "features": [
+      "NEMA/IP-rated enclosures",
+      "Weather, dust, and contaminant protection",
+      "Precise temperature regulation",
+      "Physical security features"
+    ],
+    "icon": "Antenna",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "title": "Wireless Communication Tower Enclosures",
+    "description": "Compact form factor designed to minimize space requirements on existing tower infrastructure.",
+    "features": [
+      "Corrosion resistant materials",
+      "Long-term outdoor durability",
+      "Easy access for maintenance",
+      "Efficient troubleshooting design"
+    ],
+    "icon": "Radio",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "5",
+    "title": "Electrical Design & Power Systems",
+    "description": "Robust electrical design and power system solutions tailored to specific needs of telecom and RF infrastructure.",
+    "features": [
+      "Uninterruptible Power Supply (UPS) Integration",
+      "DC Power Distribution Systems",
+      "Power Conditioning and Filtering",
+      "Remote Power Monitoring & Control"
+    ],
+    "icon": "Zap",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "title": "RF & Microwave Engineering",
+    "description": "Expertise ensuring optimal performance of your wireless systems.",
+    "features": [
+      "RF Power Amplifier Design (Liquid & Air Cooled)",
+      "Passive Component Design & Analysis",
+      "Antenna System Integration",
+      "RF Signal Integrity Analysis"
+    ],
+    "icon": "Cpu",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "7",
+    "title": "Mechanical Manufacturing",
+    "description": "In-house mechanical manufacturing capabilities ensuring controlled and efficient production process.",
+    "features": [
+      "Custom Machining & Sheet Metal Fabrication",
+      "Rapid Prototyping",
+      "Materials Expertise (stainless steel, aluminum, composites)",
+      "Quick turnaround on prototypes"
+    ],
+    "icon": "Wrench",
+    "active": true,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  }
+]

@@ -1,0 +1,659 @@
+{
+  "projectName": "Unique Broadband Systems Website",
+  "version": "0.1.0",
+  "framework": "Next.js 16.0.10 (Turbopack)",
+  "packageManager": "pnpm/npm",
+  "runningOn": "http://localhost:3001",
+  "architecture": {
+    "pattern": "App Router (Next.js 13+)",
+    "styling": "Tailwind CSS + Material Design 3",
+    "state": "React Context API",
+    "components": "Radix UI + shadcn/ui",
+    "3D": "React Three Fiber + Drei"
+  },
+  "rootStructure": {
+    "app": {
+      "description": "Next.js App Router - Routes & Pages",
+      "type": "directory",
+      "routes": {
+        "/": {
+          "file": "page.tsx",
+          "layout": "layout.tsx",
+          "description": "Homepage with hero, client logos, about section, product categories",
+          "components": [
+            "HeroSection",
+            "ClientLogos",
+            "AboutSection",
+            "ProductCategories",
+            "IndustriesSection"
+          ],
+          "seo": "Organization Schema (JSON-LD)"
+        },
+        "/about": {
+          "file": "about/page.tsx",
+          "description": "Company information, history, certifications",
+          "access": "public"
+        },
+        "/products": {
+          "file": "products/page.tsx",
+          "description": "Product listing page",
+          "access": "public",
+          "dynamicRoutes": {
+            "/products/[category]": {
+              "file": "products/[category]/page.tsx",
+              "description": "Category-specific product listing",
+              "dynamicParam": "category"
+            },
+            "/products/[category]/[product]": {
+              "file": "products/[category]/[product]/page.tsx",
+              "description": "Individual product detail page with 3D viewer",
+              "dynamicParams": ["category", "product"]
+            }
+          }
+        },
+        "/services": {
+          "file": "services/page.tsx",
+          "description": "Services offered by UBS",
+          "access": "public"
+        },
+        "/contact": {
+          "file": "contact/page.tsx",
+          "layout": "contact/layout.tsx",
+          "description": "Contact form and information",
+          "access": "public"
+        },
+        "/careers": {
+          "file": "careers/page.tsx",
+          "description": "Career opportunities",
+          "access": "public"
+        },
+        "/downloads": {
+          "file": "downloads/page.tsx",
+          "description": "Downloadable catalogs and documents",
+          "access": "public"
+        },
+        "/orders/confirmation": {
+          "file": "orders/confirmation/page.tsx",
+          "description": "Order confirmation page",
+          "access": "public"
+        },
+        "/admin": {
+          "file": "admin/page.tsx",
+          "layout": "admin/layout.tsx",
+          "description": "Admin login page",
+          "access": "protected",
+          "styles": "globals-m3-admin.css",
+          "subRoutes": {
+            "/admin/dashboard": {
+              "file": "admin/dashboard/page.tsx",
+              "description": "Main admin dashboard with Material Design 3",
+              "components": [
+                "M3AdminDashboard",
+                "M3Analytics",
+                "M3NavigationRail",
+                "M3TopAppBar"
+              ]
+            },
+            "/admin/models": {
+              "file": "admin/models/page.tsx",
+              "description": "3D model generation and management"
+            }
+          }
+        }
+      },
+      "api": {
+        "description": "Next.js API Routes",
+        "type": "directory",
+        "endpoints": {
+          "/api/admin": {
+            "routes": [
+              "/api/admin/login",
+              "/api/admin/logout",
+              "/api/admin/check",
+              "/api/admin/change-password",
+              "/api/admin/password-reset",
+              "/api/admin/users",
+              "/api/admin/settings",
+              "/api/admin/site-config",
+              "/api/admin/categories",
+              "/api/admin/products",
+              "/api/admin/orders",
+              "/api/admin/downloads",
+              "/api/admin/pages",
+              "/api/admin/page-images",
+              "/api/admin/media/upload",
+              "/api/admin/seed"
+            ],
+            "description": "Admin management API endpoints"
+          },
+          "/api/categories": {
+            "file": "route.ts",
+            "description": "Product categories CRUD operations"
+          },
+          "/api/products": {
+            "file": "route.ts",
+            "description": "Products CRUD operations"
+          },
+          "/api/orders": {
+            "description": "Order management endpoints"
+          }
+        }
+      },
+      "styling": {
+        "globals.css": "Main global styles",
+        "globals-m3-admin.css": "Material Design 3 admin styles"
+      },
+      "metadata": {
+        "robots.ts": "Robots.txt configuration",
+        "sitemap.ts": "Sitemap generation"
+      }
+    },
+    "components": {
+      "description": "Reusable React Components",
+      "type": "directory",
+      "structure": {
+        "layout": {
+          "header.tsx": "Main site header with navigation",
+          "footer.tsx": "Site footer",
+          "theme-provider.tsx": "Theme context provider"
+        },
+        "home": {
+          "description": "Homepage-specific components",
+          "files": [
+            "hero-section.tsx",
+            "client-logos.tsx",
+            "about-section.tsx",
+            "product-categories.tsx",
+            "industries-section.tsx"
+          ]
+        },
+        "products": {
+          "description": "Product-related components",
+          "files": [
+            "product-categories.tsx",
+            "product-categories-search.tsx",
+            "product-configurator.tsx",
+            "three-viewer.tsx",
+            "three-canvas.tsx",
+            "order-modal.tsx"
+          ],
+          "features": [
+            "3D product visualization",
+            "Product configuration",
+            "Category search"
+          ]
+        },
+        "cart": {
+          "description": "Shopping cart functionality",
+          "files": [
+            "cart-drawer.tsx"
+          ]
+        },
+        "admin": {
+          "description": "Admin panel components (Material Design 3)",
+          "files": [
+            "m3-admin-dashboard.tsx",
+            "m3-analytics.tsx",
+            "m3-navigation-drawer.tsx",
+            "m3-navigation-rail.tsx",
+            "m3-mobile-drawer.tsx",
+            "m3-top-app-bar.tsx",
+            "m3-products-data-table.tsx",
+            "m3-product-dialog.tsx",
+            "m3-orders-manager.tsx",
+            "m3-customers-manager.tsx",
+            "m3-inventory-overview.tsx",
+            "m3-settings-manager.tsx",
+            "m3-site-config-manager.tsx",
+            "crm-admin-dashboard.tsx",
+            "login-form.tsx",
+            "products-manager.tsx",
+            "product-form.tsx",
+            "categories-manager.tsx",
+            "category-form.tsx",
+            "downloads-manager.tsx",
+            "page-content-manager.tsx",
+            "page-images-manager.tsx",
+            "settings-manager.tsx",
+            "users-manager.tsx",
+            "model-generator.tsx"
+          ],
+          "features": [
+            "Product management",
+            "Order management",
+            "Customer management",
+            "Analytics dashboard",
+            "Site configuration",
+            "User management",
+            "3D model generation"
+          ]
+        },
+        "ui": {
+          "description": "Shadcn/ui + Radix UI components",
+          "components": [
+            "accordion",
+            "alert-dialog",
+            "alert",
+            "aspect-ratio",
+            "avatar",
+            "badge",
+            "breadcrumb",
+            "button-group",
+            "button",
+            "calendar",
+            "card",
+            "carousel",
+            "chart",
+            "checkbox",
+            "collapsible",
+            "command",
+            "context-menu",
+            "dialog",
+            "drawer",
+            "dropdown-menu",
+            "empty",
+            "field",
+            "form",
+            "hover-card",
+            "input-group",
+            "input-otp",
+            "input",
+            "item",
+            "kbd",
+            "label",
+            "menubar",
+            "navigation-menu",
+            "pagination",
+            "popover",
+            "progress",
+            "radio-group",
+            "resizable",
+            "scroll-area",
+            "select",
+            "separator",
+            "sheet",
+            "sidebar",
+            "skeleton",
+            "slider",
+            "sonner",
+            "spinner",
+            "switch",
+            "table",
+            "tabs",
+            "textarea",
+            "toast",
+            "toaster",
+            "toggle-group",
+            "toggle",
+            "tooltip"
+          ]
+        }
+      }
+    },
+    "contexts": {
+      "description": "React Context for Global State",
+      "type": "directory",
+      "files": {
+        "cart-context.tsx": {
+          "description": "Shopping cart state management",
+          "provides": [
+            "CartProvider",
+            "useCart hook"
+          ],
+          "state": [
+            "cart items",
+            "add to cart",
+            "remove from cart",
+            "update quantity",
+            "clear cart"
+          ]
+        }
+      }
+    },
+    "lib": {
+      "description": "Utility Libraries & Helper Functions",
+      "type": "directory",
+      "files": {
+        "utils.ts": "General utility functions (cn, etc.)",
+        "auth.ts": "Authentication helpers",
+        "db.ts": "Database utilities",
+        "local-database.ts": "Local file-based database operations",
+        "admin-utils.ts": "Admin-specific utilities",
+        "order-utils.ts": "Order processing utilities",
+        "product-config.ts": "Product configuration logic",
+        "site-config.ts": "Site configuration management",
+        "get-site-config.ts": "Site config retrieval"
+      }
+    },
+    "hooks": {
+      "description": "Custom React Hooks",
+      "type": "directory",
+      "files": {
+        "use-mobile.ts": "Mobile detection hook",
+        "use-page-content.ts": "Page content management",
+        "use-page-images.ts": "Page images management",
+        "use-site-config.ts": "Site configuration hook",
+        "use-toast.ts": "Toast notification hook"
+      }
+    },
+    "data": {
+      "description": "JSON Data Store (File-based Database)",
+      "type": "directory",
+      "files": {
+        "categories.json": {
+          "description": "Product categories database",
+          "structure": {
+            "fields": [
+              "id",
+              "name",
+              "slug",
+              "description",
+              "image",
+              "createdAt",
+              "updatedAt"
+            ],
+            "categories": [
+              "Waveguides",
+              "Couplers",
+              "Splitter Combiners",
+              "Waveguide Terminations",
+              "Filters",
+              "Circulators & Isolators",
+              "Antennas",
+              "Amplifiers"
+            ]
+          }
+        },
+        "products.json": {
+          "description": "Products database (1397 lines, multiple products)",
+          "structure": {
+            "fields": [
+              "id",
+              "categoryId",
+              "name",
+              "slug",
+              "seriesNo",
+              "description",
+              "partNumberPrefix",
+              "sku",
+              "images",
+              "pricingEnabled",
+              "configuration",
+              "createdAt",
+              "updatedAt"
+            ],
+            "configuration": {
+              "wgSizes": "Waveguide sizes (e.g., WR90/WG16)",
+              "materials": "Material types (ALUMINUM, etc.)",
+              "geometries": "Geometric types",
+              "finishes": "Surface finishes (NICKEL, etc.)",
+              "paints": "Paint options"
+            }
+          }
+        },
+        "settings.json": {
+          "description": "Application settings and configuration"
+        },
+        "site-config.json": {
+          "description": "Site-wide configuration",
+          "sections": {
+            "general": {
+              "storeName": "Unique Broadband Systems",
+              "storeTagline": "Advanced Broadband Solutions",
+              "cageCode": "L0LD9",
+              "currency": "USD",
+              "timezone": "America/Toronto"
+            },
+            "contact": {
+              "phone": "705-726-7577",
+              "tollFree": "1-877-669-8533",
+              "email": "info@uniquesys.com",
+              "address": {
+                "street": "230 Bayview Drive",
+                "city": "Barrie",
+                "state": "ON",
+                "country": "Canada"
+              }
+            },
+            "social": {
+              "linkedin": "Company LinkedIn profile"
+            },
+            "seo": {
+              "metaTitle": "SEO title",
+              "metaDescription": "SEO description",
+              "keywords": "Array of keywords"
+            },
+            "homepage": {
+              "hero": "Hero section configuration",
+              "aboutSection": "About section data",
+              "clientLogos": "Client logo array",
+              "industries": "Industries served"
+            },
+            "about": "About page content",
+            "certifications": "ISO 9001:2015, ITAR, etc.",
+            "capabilities": "Manufacturing capabilities"
+          }
+        }
+      }
+    },
+    "public": {
+      "description": "Static Assets",
+      "type": "directory",
+      "structure": {
+        "images": "Product and general images",
+        "logos": "Client and partner logos",
+        "models": "3D model files (.glb)",
+        "page-images": "CMS page images",
+        "downloads": "Downloadable catalogs and documents",
+        "manifest.json": "PWA manifest"
+      }
+    },
+    "docs": {
+      "description": "Documentation Files",
+      "type": "directory",
+      "files": [
+        "ADMIN_CONSOLE.md",
+        "ADMIN_PANEL.md",
+        "ADMIN_PRODUCTS.md",
+        "ADMIN_REBUILD.md",
+        "DOWNLOADS_ADMIN.md",
+        "INFORMATION_ARCHITECTURE.md",
+        "ORDER_SYSTEM.md",
+        "PAGE_IMAGES.md",
+        "ADMIN_QUICK_START.md",
+        "ADMIN_VISUAL_GUIDE.md",
+        "TRACKING_CLEANUP.md"
+      ]
+    },
+    "scripts": {
+      "description": "Build & Utility Scripts",
+      "type": "directory",
+      "files": {
+        "generate-models.mjs": "3D model generation script"
+      }
+    },
+    "html-version": {
+      "description": "Legacy HTML version",
+      "type": "directory",
+      "files": [
+        "index.html",
+        "about.html",
+        "products.html",
+        "product-detail.html",
+        "services.html",
+        "contact.html",
+        "downloads.html"
+      ]
+    },
+    "GLB file": {
+      "description": "3D model assets directory",
+      "type": "directory"
+    }
+  },
+  "configuration": {
+    "next.config.mjs": "Next.js configuration",
+    "tailwind.config.ts": "Tailwind CSS configuration",
+    "tsconfig.json": "TypeScript configuration",
+    "postcss.config.mjs": "PostCSS configuration",
+    "components.json": "Shadcn/ui components configuration",
+    "package.json": "Dependencies and scripts",
+    "pnpm-lock.yaml": "Lock file"
+  },
+  "dependencies": {
+    "framework": {
+      "next": "16.0.10",
+      "react": "Latest",
+      "react-dom": "Latest"
+    },
+    "ui": {
+      "@radix-ui/*": "Radix UI primitives",
+      "shadcn/ui": "UI component system",
+      "tailwindcss": "CSS framework",
+      "class-variance-authority": "Component variants",
+      "clsx": "Class name utilities"
+    },
+    "3d": {
+      "@react-three/fiber": "9.5.0",
+      "@react-three/drei": "10.7.7",
+      "three": "3D rendering"
+    },
+    "forms": {
+      "react-hook-form": "Form handling",
+      "@hookform/resolvers": "Form validation",
+      "zod": "Schema validation"
+    },
+    "utilities": {
+      "date-fns": "Date utilities",
+      "embla-carousel-react": "Carousel",
+      "cmdk": "Command menu",
+      "nodemailer": "Email sending"
+    }
+  },
+  "features": {
+    "public": [
+      "Product catalog with categories",
+      "3D product visualization (GLB models)",
+      "Product configurator",
+      "Shopping cart",
+      "Order placement",
+      "Contact form",
+      "Downloads section",
+      "Company information",
+      "Career opportunities",
+      "SEO optimization (JSON-LD, metadata)"
+    ],
+    "admin": [
+      "Material Design 3 interface",
+      "Product management (CRUD)",
+      "Category management",
+      "Order management",
+      "Customer management",
+      "Analytics dashboard",
+      "Site configuration (CMS)",
+      "Page content management",
+      "Image management",
+      "User management",
+      "Downloads management",
+      "3D model generation",
+      "Settings management",
+      "Authentication & authorization"
+    ]
+  },
+  "dataFlow": {
+    "frontend": "React Components → Hooks → Context/State",
+    "backend": "API Routes → lib utilities → data/*.json files",
+    "admin": "Admin Components → API Routes → File-based Database",
+    "products": "Product Pages → Product Configurator → Cart Context → Order API"
+  },
+  "routing": {
+    "type": "App Router (Next.js 13+)",
+    "publicRoutes": [
+      "/",
+      "/about",
+      "/products",
+      "/products/[category]",
+      "/products/[category]/[product]",
+      "/services",
+      "/contact",
+      "/careers",
+      "/downloads",
+      "/orders/confirmation"
+    ],
+    "protectedRoutes": [
+      "/admin",
+      "/admin/dashboard",
+      "/admin/models"
+    ],
+    "apiRoutes": [
+      "/api/admin/*",
+      "/api/categories",
+      "/api/products",
+      "/api/orders"
+    ]
+  },
+  "styling": {
+    "system": "Tailwind CSS",
+    "theme": "Light/Dark mode support",
+    "adminTheme": "Material Design 3",
+    "components": "shadcn/ui + custom components",
+    "icons": "Radix Icons",
+    "fonts": "System fonts"
+  },
+  "database": {
+    "type": "File-based JSON storage",
+    "location": "/data/*.json",
+    "tables": [
+      "categories.json",
+      "products.json",
+      "settings.json",
+      "site-config.json"
+    ],
+    "operations": "CRUD via lib/local-database.ts"
+  },
+  "seo": {
+    "metadata": "Next.js Metadata API",
+    "structuredData": "JSON-LD schemas",
+    "sitemap": "Dynamic sitemap.ts",
+    "robots": "Dynamic robots.ts",
+    "openGraph": "OG tags configured",
+    "keywords": "RF, Microwave, Waveguides, Canadian manufacturer"
+  },
+  "businessInfo": {
+    "companyName": "Unique Broadband Systems (UBS)",
+    "parentCompany": "DOL Technologies Inc.",
+    "established": "1990",
+    "location": "Barrie, Ontario, Canada",
+    "cageCode": "L0LD9",
+    "certifications": [
+      "ISO 9001:2015",
+      "ITAR compliant"
+    ],
+    "industries": [
+      "Broadcast",
+      "Military",
+      "SATCOM",
+      "Medical",
+      "Scientific",
+      "Radar"
+    ],
+    "products": [
+      "Waveguides",
+      "Couplers",
+      "Splitters/Combiners",
+      "Terminations",
+      "Filters",
+      "Circulators",
+      "Isolators",
+      "Antennas",
+      "Amplifiers"
+    ]
+  },
+  "devInfo": {
+    "runCommand": "npm run dev",
+    "buildCommand": "npm run build",
+    "startCommand": "npm start",
+    "lintCommand": "npm run lint",
+    "devServer": "http://localhost:3001",
+    "defaultPort": "3000 (currently 3001)"
+  }
+}

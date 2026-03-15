@@ -1,0 +1,29 @@
+[
+  {
+    "id": "plan_starter",
+    "name": "Starter",
+    "monthlyPrice": 0,
+    "commissionRate": 0.15,
+    "listingFee": 0.2,
+    "productLimit": 50,
+    "features": ["Basic storefront", "Standard support"]
+  },
+  {
+    "id": "plan_pro",
+    "name": "Pro",
+    "monthlyPrice": 49,
+    "commissionRate": 0.08,
+    "listingFee": 0,
+    "productLimit": null,
+    "features": ["Unlimited products", "Featured placement", "Priority support"]
+  },
+  {
+    "id": "plan_enterprise",
+    "name": "Enterprise",
+    "monthlyPrice": 199,
+    "commissionRate": 0.06,
+    "listingFee": 0,
+    "productLimit": null,
+    "features": ["Bulk API access", "Dedicated account manager", "Custom SLAs"]
+  }
+]

@@ -1,0 +1,80 @@
+
+> unique-broadband-systems@0.1.0 prebuild
+> npm run generate:manifest
+
+
+> unique-broadband-systems@0.1.0 generate:manifest
+> node scripts/generate-manifest.mjs
+
+🚀 Generating asset manifest...
+
+📂 Scanning for assets...
+   ✓ Found 49 images
+   ✓ Found 1058 3D models
+
+📦 Loading product data...
+   ✓ Loaded 45 products
+   ✓ Loaded 5 categories
+
+🔗 Matching assets with products...
+   ✓ 0 products matched with 3D models
+
+💾 Saving manifest...
+   ✓ Manifest saved to /home/ankursinha/Downloads/uniquebroadbandsystemswebsite1(1)/data/manifest.json
+
+✅ Manifest generation complete!
+
+📊 Summary:
+   Products: 45
+   Categories: 5
+   Images: 49
+   3D Models: 1058
+   Products with 3D: 0
+
+
+> unique-broadband-systems@0.1.0 build
+> next build
+
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+   ▲ Next.js 16.0.10 (Turbopack)
+   - Environments: .env.local
+
+ ⚠ The "middleware" file convention is deprecated. Please use "proxy" instead. Learn more: https://nextjs.org/docs/messages/middleware-to-proxy
+   Creating an optimized production build ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+
+> Build error occurred
+Error: Turbopack build failed with 1 errors:
+./src/lib/sku-asset-resolver.ts:151:14
+Module not found: Can't resolve 'fs'
+[0m [90m 149 |[39m
+ [90m 150 |[39m   [90m// Dynamic imports to avoid bundling in client[39m
+[31m[1m>[22m[39m[90m 151 |[39m   [36mconst[39m fs [33m=[39m require([32m'fs'[39m)[33m.[39mpromises[33m;[39m
+ [90m     |[39m              [31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m[31m[1m^[22m[39m
+ [90m 152 |[39m   [36mconst[39m path [33m=[39m require([32m'path'[39m)[33m;[39m
+ [90m 153 |[39m
+ [90m 154 |[39m   [36mconst[39m publicDir [33m=[39m path[33m.[39mjoin(process[33m.[39mcwd()[33m,[39m [32m'public'[39m)[33m;[39m[0m
+
+
+
+Import traces:
+  App Route:
+    ./src/lib/sku-asset-resolver.ts
+    ./src/lib/asset-scanner.ts
+    ./app/api/manifest/route.ts
+
+  Client Component Browser:
+    ./src/lib/sku-asset-resolver.ts [Client Component Browser]
+    ./app/inventory/[sku]/page.tsx [Client Component Browser]
+    ./app/inventory/[sku]/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/lib/sku-asset-resolver.ts [Client Component SSR]
+    ./app/inventory/[sku]/page.tsx [Client Component SSR]
+    ./app/inventory/[sku]/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (./src/lib/sku-asset-resolver.ts:151:14)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)

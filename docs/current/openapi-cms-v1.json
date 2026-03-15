@@ -1,0 +1,270 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "UBS CMS API",
+    "version": "1.0.0",
+    "description": "Admin CMS and public Site Config API contract"
+  },
+  "servers": [
+    { "url": "https://api.uniquesys.com" },
+    { "url": "http://localhost:3000" }
+  ],
+  "paths": {
+    "/api/site-config": {
+      "get": {
+        "summary": "Get public site configuration",
+        "responses": {
+          "200": {
+            "description": "Site configuration payload",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SiteConfigResponse" }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/admin/site-config": {
+      "patch": {
+        "summary": "Update global site configuration",
+        "security": [{ "cookieAuth": [] }],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": { "$ref": "#/components/schemas/SiteConfigUpdateRequest" }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Config updated",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/SiteConfigResponse" }
+              }
+            }
+          },
+          "400": { "description": "Validation error", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ApiError" } } } },
+          "401": { "description": "Unauthorized", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ApiError" } } } }
+        }
+      }
+    },
+    "/api/admin/media/upload": {
+      "post": {
+        "summary": "Upload media and generate variants",
+        "security": [{ "cookieAuth": [] }],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "type": "object",
+                "required": ["file"],
+                "properties": {
+                  "file": { "type": "string", "format": "binary" },
+                  "kind": { "type": "string", "enum": ["logo", "favicon", "image", "svg", "document", "video"] }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "Upload result",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/MediaUploadResponse" }
+              }
+            }
+          },
+          "400": { "description": "Validation error", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ApiError" } } } },
+          "413": { "description": "File too large", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ApiError" } } } }
+        }
+      }
+    },
+    "/api/admin/products": {
+      "get": {
+        "summary": "List products",
+        "security": [{ "cookieAuth": [] }],
+        "responses": {
+          "200": {
+            "description": "Product list",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["success", "data"],
+                  "properties": {
+                    "success": { "type": "boolean", "const": true },
+                    "data": { "type": "array", "items": { "$ref": "#/components/schemas/Product" } }
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Create product",
+        "security": [{ "cookieAuth": [] }],
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ProductCreateRequest" } } }
+        },
+        "responses": {
+          "201": {
+            "description": "Created",
+            "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Product" } } }
+          }
+        }
+      }
+    },
+    "/api/admin/products/{id}": {
+      "patch": {
+        "summary": "Update product",
+        "security": [{ "cookieAuth": [] }],
+        "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "string" } }],
+        "requestBody": {
+          "required": true,
+          "content": { "application/json": { "schema": { "$ref": "#/components/schemas/ProductUpdateRequest" } } }
+        },
+        "responses": {
+          "200": { "description": "Updated", "content": { "application/json": { "schema": { "$ref": "#/components/schemas/Product" } } } }
+        }
+      },
+      "delete": {
+        "summary": "Delete product",
+        "security": [{ "cookieAuth": [] }],
+        "parameters": [{ "name": "id", "in": "path", "required": true, "schema": { "type": "string" } }],
+        "responses": { "204": { "description": "Deleted" } }
+      }
+    }
+  },
+  "components": {
+    "securitySchemes": {
+      "cookieAuth": { "type": "apiKey", "in": "cookie", "name": "ubs_admin_session" }
+    },
+    "schemas": {
+      "ApiError": {
+        "type": "object",
+        "required": ["success", "error", "timestamp"],
+        "properties": {
+          "success": { "type": "boolean", "const": false },
+          "error": {
+            "type": "object",
+            "required": ["code", "message"],
+            "properties": {
+              "code": { "type": "string" },
+              "message": { "type": "string" },
+              "details": {}
+            }
+          },
+          "timestamp": { "type": "string", "format": "date-time" }
+        }
+      },
+      "SiteConfigResponse": {
+        "type": "object",
+        "required": ["success", "data"],
+        "properties": {
+          "success": { "type": "boolean", "const": true },
+          "data": {
+            "type": "object",
+            "required": ["branding", "media", "integrations"],
+            "properties": {
+              "branding": {
+                "type": "object",
+                "required": ["siteName", "logoAssetId", "faviconAssetId", "colors"],
+                "properties": {
+                  "siteName": { "type": "string" },
+                  "logoAssetId": { "type": "string" },
+                  "faviconAssetId": { "type": "string" },
+                  "colors": {
+                    "type": "object",
+                    "required": ["primary", "secondary", "accent"],
+                    "properties": {
+                      "primary": { "type": "string", "pattern": "^#(?:[0-9a-fA-F]{3}){1,2}$" },
+                      "secondary": { "type": "string", "pattern": "^#(?:[0-9a-fA-F]{3}){1,2}$" },
+                      "accent": { "type": "string", "pattern": "^#(?:[0-9a-fA-F]{3}){1,2}$" }
+                    }
+                  }
+                }
+              },
+              "media": { "type": "object" },
+              "integrations": { "type": "object" }
+            }
+          }
+        }
+      },
+      "SiteConfigUpdateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "branding": { "type": "object" },
+          "media": { "type": "object" },
+          "integrations": { "type": "object" }
+        }
+      },
+      "MediaUploadResponse": {
+        "type": "object",
+        "required": ["assetId", "originalUrl", "variants", "isSvgSanitized"],
+        "properties": {
+          "assetId": { "type": "string" },
+          "originalUrl": { "type": "string", "format": "uri" },
+          "webpUrl": { "type": "string", "format": "uri" },
+          "variants": {
+            "type": "object",
+            "properties": {
+              "thumbnail": { "type": "string", "format": "uri" },
+              "mobile": { "type": "string", "format": "uri" },
+              "desktop": { "type": "string", "format": "uri" }
+            }
+          },
+          "isSvgSanitized": { "type": "boolean" }
+        }
+      },
+      "Product": {
+        "type": "object",
+        "required": ["id", "name", "slug", "sku", "categoryId", "price", "currency", "status"],
+        "properties": {
+          "id": { "type": "string" },
+          "name": { "type": "string" },
+          "slug": { "type": "string" },
+          "sku": { "type": "string" },
+          "description": { "type": "string" },
+          "primaryImageAssetId": { "type": "string" },
+          "galleryAssetIds": { "type": "array", "items": { "type": "string" } },
+          "model3dAssetId": { "type": "string" },
+          "categoryId": { "type": "string" },
+          "price": { "type": "number" },
+          "currency": { "type": "string", "enum": ["CAD", "USD"] },
+          "status": { "type": "string", "enum": ["draft", "published", "archived"] }
+        }
+      },
+      "ProductCreateRequest": {
+        "allOf": [
+          { "$ref": "#/components/schemas/Product" },
+          { "type": "object", "required": ["name", "slug", "sku", "categoryId", "price"] }
+        ]
+      },
+      "ProductUpdateRequest": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "name": { "type": "string" },
+          "slug": { "type": "string" },
+          "sku": { "type": "string" },
+          "description": { "type": "string" },
+          "primaryImageAssetId": { "type": "string" },
+          "galleryAssetIds": { "type": "array", "items": { "type": "string" } },
+          "model3dAssetId": { "type": "string" },
+          "categoryId": { "type": "string" },
+          "price": { "type": "number" },
+          "currency": { "type": "string", "enum": ["CAD", "USD"] },
+          "status": { "type": "string", "enum": ["draft", "published", "archived"] }
+        }
+      }
+    }
+  }
+}

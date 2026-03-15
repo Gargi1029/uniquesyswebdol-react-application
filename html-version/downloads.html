@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Downloads - Unique Broadband Systems</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0066cc',
+            accent: '#d4a800',
+            background: '#0a1628',
+            card: '#0f1f35',
+            border: '#1e3a5f',
+            muted: '#64748b',
+            secondary: '#162d4a'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background-color: #0a1628; color: #f8fafc; }
+    .nav-link:hover { color: #0066cc; background-color: rgba(22, 45, 74, 0.5); }
+    .mobile-menu { display: none; }
+    .mobile-menu.active { display: block; }
+    .download-card:hover { border-color: #0066cc; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-card border-b border-border">
+    <div class="bg-secondary/50 py-2">
+      <div class="container mx-auto flex flex-wrap items-center justify-between gap-2 px-4">
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2">
+            <img src="https://flagcdn.com/w40/ca.png" alt="Canadian Flag" class="w-6 h-4 rounded-sm">
+            <span class="text-xs text-muted">Canadian Made Advanced Technologies</span>
+          </div>
+          <span class="text-xs text-accent font-semibold">CAGE CODE: L0LD9</span>
+        </div>
+        <div class="flex items-center gap-4 text-xs">
+          <a href="tel:18776698533" class="flex items-center gap-1 text-muted hover:text-white">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            Canada & USA 1-877-669-8533
+          </a>
+          <a href="mailto:sales@uniquesys.com" class="flex items-center gap-1 text-muted hover:text-primary">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            sales@uniquesys.com
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between py-4">
+        <a href="index.html" class="flex items-center">
+          <img src="/images/ubs-logo-20white.png" alt="UBS Logo" class="h-12 w-auto">
+        </a>
+        <nav class="hidden lg:flex items-center gap-1">
+          <a href="index.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">HOME</a>
+          <a href="products.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">PRODUCTS</a>
+          <a href="services.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">SERVICES</a>
+          <a href="about.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">ABOUT US</a>
+          <a href="contact.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">CONTACT US</a>
+          <a href="careers.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">CAREERS</a>
+          <a href="downloads.html" class="nav-link px-4 py-2 text-sm font-medium text-primary rounded transition-colors">DOWNLOADS</a>
+        </nav>
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+      <nav id="mobileMenu" class="mobile-menu lg:hidden py-4 border-t border-border">
+        <a href="index.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">HOME</a>
+        <a href="products.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">PRODUCTS</a>
+        <a href="services.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">SERVICES</a>
+        <a href="about.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">ABOUT US</a>
+        <a href="contact.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">CONTACT US</a>
+        <a href="careers.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">CAREERS</a>
+        <a href="downloads.html" class="block px-4 py-3 text-sm font-medium text-primary">DOWNLOADS</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="py-12 bg-card border-b border-border">
+    <div class="container mx-auto px-4">
+      <nav class="text-sm text-muted mb-4">
+        <a href="index.html" class="hover:text-primary">Home</a> / <span class="text-white">Downloads</span>
+      </nav>
+      <h1 class="text-3xl lg:text-4xl font-bold"><span class="text-primary">Downloads</span></h1>
+      <p class="text-muted mt-2">Access our product catalogs, datasheets, and technical documentation</p>
+    </div>
+  </section>
+
+  <!-- Downloads Content -->
+  <section class="py-16">
+    <div class="container mx-auto px-4">
+      <!-- Catalogs -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-bold mb-6">Product <span class="text-accent">Catalogs</span></h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="#" class="download-card flex items-center gap-4 bg-card rounded-lg border border-border p-6 transition-colors">
+            <div class="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center flex-shrink-0">
+              <svg class="w-6 h-6 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 2l5 5h-5V4zM6 4h6v6h6v10H6V4z"></path></svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold mb-1">Full Product Catalog 2026</h3>
+              <p class="text-sm text-muted">PDF - 15.2 MB</p>
+            </div>
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+          </a>
+          <a href="#" class="download-card flex items-center gap-4 bg-card rounded-lg border border-border p-6 transition-colors">
+            <div class="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center flex-shrink-0">
+              <svg class="w-6 h-6 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 2l5 5h-5V4zM6 4h6v6h6v10H6V4z"></path></svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold mb-1">Waveguide Components</h3>
+              <p class="text-sm text-muted">PDF - 8.4 MB</p>
+            </div>
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+          </a>
+          <a href="#" class="download-card flex items-center gap-4 bg-card rounded-lg border border-border p-6 transition-colors">
+            <div class="w-12 h-12 rounded-full bg-red-500/10 flex items-center justify-center flex-shrink-0">
+              <svg class="w-6 h-6 text-red-500" fill="currentColor" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6zm-1 2l5 5h-5V4zM6 4h6v6h6v10H6V4z"></path></svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold mb-1">Military Products</h3>
+              <p class="text-sm text-muted">PDF - 5.1 MB</p>
+            </div>
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Datasheets -->
+      <div class="mb-12">
+        <h2 class="text-2xl font-bold mb-6">Technical <span class="text-accent">Datasheets</span></h2>
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <a href="#" class="download-card flex items-center gap-4 bg-card rounded-lg border border-border p-6 transition-colors">
+            <div class="w-12 h-12 rounded-full bg-blue-500/10 flex items-center justify-center flex-shrink-0">
+              <svg class="w-6 h-6 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"></path></svg>
+            </div>
+            <div class="flex-1">
+              <h3 class="font-semibold mb-1">WR90 Series Datasheet</h3>
+              <p class="text-sm text-muted">PDF - 1.2 MB</p>
+            </div>
+            <svg class="w-5 h-5 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0

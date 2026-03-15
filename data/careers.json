@@ -1,0 +1,71 @@
+[
+  {
+    "id": "1",
+    "title": "RF Engineer",
+    "location": "Barrie, ON",
+    "type": "Full-time",
+    "description": "Design and develop RF/Microwave circuits and systems for satellite, military, and broadcast applications.",
+    "requirements": [
+      "Bachelor's degree in Electrical Engineering or related field",
+      "Experience with RF circuit design and simulation tools",
+      "Knowledge of electromagnetic theory and RF measurements",
+      "Strong problem-solving and analytical skills"
+    ],
+    "responsibilities": [
+      "Design RF/Microwave circuits and systems",
+      "Perform simulations and analysis",
+      "Test and validate designs",
+      "Collaborate with cross-functional teams"
+    ],
+    "active": true,
+    "applicantCount": 0,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "2",
+    "title": "Mechanical Design Engineer",
+    "location": "Barrie, ON",
+    "type": "Full-time",
+    "description": "Create mechanical designs for enclosures, heat sinks, and custom manufacturing solutions.",
+    "requirements": [
+      "Bachelor's degree in Mechanical Engineering",
+      "Proficiency in CAD software (SolidWorks, AutoCAD)",
+      "Understanding of manufacturing processes",
+      "Strong attention to detail"
+    ],
+    "responsibilities": [
+      "Design mechanical enclosures and assemblies",
+      "Create detailed engineering drawings",
+      "Work with manufacturing team for prototyping",
+      "Optimize designs for manufacturability"
+    ],
+    "active": true,
+    "applicantCount": 0,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "title": "Production Technician",
+    "location": "Barrie, ON",
+    "type": "Full-time",
+    "description": "Assemble and test RF components and systems following quality standards.",
+    "requirements": [
+      "Technical diploma or equivalent experience",
+      "Experience with electronic assembly",
+      "Ability to read technical drawings and schematics",
+      "Quality-focused mindset"
+    ],
+    "responsibilities": [
+      "Assemble RF components and systems",
+      "Perform quality control testing",
+      "Follow manufacturing procedures and safety protocols",
+      "Maintain accurate production records"
+    ],
+    "active": true,
+    "applicantCount": 0,
+    "createdAt": "2026-01-28T00:00:00.000Z",
+    "updatedAt": "2026-01-28T00:00:00.000Z"
+  }
+]

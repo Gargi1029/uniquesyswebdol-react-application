@@ -1,0 +1,722 @@
+/* ============================================= */
+/* IBM CARBON DESIGN SYSTEM - ADMIN INTERFACE  */
+/* ============================================= */
+/* Professional Admin Panel with Carbon Design */
+/* 2x Grid System | Progressive Disclosure     */
+/* High Contrast | Standardized Hierarchy      */
+/* ============================================= */
+
+/* Carbon Design System Imports */
+@import '@carbon/react/scss/reset';
+@import '@carbon/react/scss/themes';
+@import '@carbon/react/scss/theme';
+@import '@carbon/react/scss/spacing';
+@import '@carbon/react/scss/breakpoint';
+@import '@carbon/react/scss/grid';
+@import '@carbon/react/scss/components';
+@import '@carbon/charts/styles.css';
+
+/* ============================================= */
+/* CARBON THEME CONFIGURATION                   */
+/* ============================================= */
+
+:root {
+  /* IBM Carbon White Theme (g10) - Professional & Clean */
+  --cds-background: #ffffff;
+  --cds-layer-01: #f4f4f4;
+  --cds-layer-02: #ffffff;
+  --cds-layer-03: #f4f4f4;
+  --cds-layer-accent-01: #e0e0e0;
+  --cds-field-01: #f4f4f4;
+  --cds-field-02: #ffffff;
+  
+  /* Text Colors - High Contrast for Accessibility */
+  --cds-text-primary: #161616;
+  --cds-text-secondary: #525252;
+  --cds-text-placeholder: #a8a8a8;
+  --cds-text-on-color: #ffffff;
+  --cds-text-helper: #6f6f6f;
+  --cds-text-error: #da1e28;
+  --cds-text-inverse: #ffffff;
+  
+  /* Interactive Colors */
+  --cds-interactive: #0f62fe;
+  --cds-link-primary: #0f62fe;
+  --cds-link-secondary: #0043ce;
+  --cds-link-visited: #8a3ffc;
+  
+  /* UI Colors */
+  --cds-ui-background: #ffffff;
+  --cds-ui-01: #f4f4f4;
+  --cds-ui-02: #ffffff;
+  --cds-ui-03: #e0e0e0;
+  --cds-ui-04: #8d8d8d;
+  --cds-ui-05: #161616;
+  
+  /* Border Colors */
+  --cds-border-subtle-00: #e0e0e0;
+  --cds-border-subtle-01: #c6c6c6;
+  --cds-border-strong-01: #8d8d8d;
+  --cds-border-inverse: #161616;
+  
+  /* State Colors */
+  --cds-support-error: #da1e28;
+  --cds-support-success: #24a148;
+  --cds-support-warning: #f1c21b;
+  --cds-support-info: #0043ce;
+  
+  /* Focus & Hover */
+  --cds-focus: #0f62fe;
+  --cds-hover-primary: #0353e9;
+  --cds-hover-ui: #e5e5e5;
+  --cds-active-primary: #002d9c;
+  --cds-active-ui: #c6c6c6;
+  
+  /* Spacing Scale - 2x Grid System */
+  --cds-spacing-01: 0.125rem;  /* 2px */
+  --cds-spacing-02: 0.25rem;   /* 4px */
+  --cds-spacing-03: 0.5rem;    /* 8px */
+  --cds-spacing-04: 0.75rem;   /* 12px */
+  --cds-spacing-05: 1rem;      /* 16px */
+  --cds-spacing-06: 1.5rem;    /* 24px */
+  --cds-spacing-07: 2rem;      /* 32px */
+  --cds-spacing-08: 2.5rem;    /* 40px */
+  --cds-spacing-09: 3rem;      /* 48px */
+  --cds-spacing-10: 4rem;      /* 64px */
+  --cds-spacing-11: 5rem;      /* 80px */
+  --cds-spacing-12: 6rem;      /* 96px */
+  --cds-spacing-13: 10rem;     /* 160px */
+  
+  /* Typography Scale - Two Weights Max */
+  --cds-font-family-sans: 'IBM Plex Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+  --cds-font-family-mono: 'IBM Plex Mono', 'Menlo', 'DejaVu Sans Mono', 'Bitstream Vera Sans Mono', Courier, monospace;
+  
+  /* Font Weights - Only Two for Standardization */
+  --cds-font-weight-regular: 400;
+  --cds-font-weight-semibold: 600;
+  
+  /* Font Sizes - Clear Hierarchy */
+  --cds-font-size-01: 0.75rem;    /* 12px - Helper text */
+  --cds-font-size-02: 0.875rem;   /* 14px - Body text */
+  --cds-font-size-03: 1rem;       /* 16px - Body emphasized */
+  --cds-font-size-04: 1.125rem;   /* 18px - Heading 05 */
+  --cds-font-size-05: 1.25rem;    /* 20px - Heading 04 */
+  --cds-font-size-06: 1.5rem;     /* 24px - Heading 03 */
+  --cds-font-size-07: 1.75rem;    /* 28px - Heading 02 */
+  --cds-font-size-08: 2rem;       /* 32px - Heading 01 */
+  
+  /* Line Heights */
+  --cds-line-height-tight: 1.25;
+  --cds-line-height-normal: 1.5;
+  --cds-line-height-loose: 1.75;
+  
+  /* Elevation (Shadows) */
+  --cds-shadow-01: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --cds-shadow-02: 0 2px 6px rgba(0, 0, 0, 0.12);
+  --cds-shadow-03: 0 4px 8px rgba(0, 0, 0, 0.15);
+  --cds-shadow-04: 0 8px 16px rgba(0, 0, 0, 0.18);
+  
+  /* Layer Tokens for Depth */
+  --cds-layer-depth-01: var(--cds-shadow-01);
+  --cds-layer-depth-02: var(--cds-shadow-02);
+  --cds-layer-depth-03: var(--cds-shadow-03);
+}
+
+/* ============================================= */
+/* CARBON ADMIN SCOPE - CSS ISOLATION           */
+/* ============================================= */
+
+.carbon-admin {
+  /* Reset and Base Styles */
+  font-family: var(--cds-font-family-sans);
+  font-size: var(--cds-font-size-02);
+  font-weight: var(--cds-font-weight-regular);
+  line-height: var(--cds-line-height-normal);
+  color: var(--cds-text-primary);
+  background-color: var(--cds-background);
+  
+  /* Smooth Rendering */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  
+  /* 2x Grid System Base */
+  box-sizing: border-box;
+  
+  /* Full Viewport */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.carbon-admin *,
+.carbon-admin *::before,
+.carbon-admin *::after {
+  box-sizing: border-box;
+}
+
+/* ============================================= */
+/* 2X GRID SYSTEM - IBM CARBON                  */
+/* ============================================= */
+
+.carbon-grid {
+  display: grid;
+  gap: var(--cds-spacing-05);
+  padding: var(--cds-spacing-05);
+}
+
+.carbon-grid-2col {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.carbon-grid-3col {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.carbon-grid-4col {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+/* Responsive Grid Breakpoints */
+@media (max-width: 672px) {
+  .carbon-grid-2col,
+  .carbon-grid-3col,
+  .carbon-grid-4col {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (min-width: 672px) and (max-width: 1056px) {
+  .carbon-grid-3col,
+  .carbon-grid-4col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ============================================= */
+/* TYPOGRAPHY - STANDARDIZED HIERARCHY          */
+/* ============================================= */
+
+.carbon-admin h1 {
+  font-size: var(--cds-font-size-08);
+  font-weight: var(--cds-font-weight-semibold);
+  line-height: var(--cds-line-height-tight);
+  color: var(--cds-text-primary);
+  margin: 0 0 var(--cds-spacing-06) 0;
+}
+
+.carbon-admin h2 {
+  font-size: var(--cds-font-size-07);
+  font-weight: var(--cds-font-weight-semibold);
+  line-height: var(--cds-line-height-tight);
+  color: var(--cds-text-primary);
+  margin: 0 0 var(--cds-spacing-05) 0;
+}
+
+.carbon-admin h3 {
+  font-size: var(--cds-font-size-06);
+  font-weight: var(--cds-font-weight-semibold);
+  line-height: var(--cds-line-height-tight);
+  color: var(--cds-text-primary);
+  margin: 0 0 var(--cds-spacing-05) 0;
+}
+
+.carbon-admin h4 {
+  font-size: var(--cds-font-size-05);
+  font-weight: var(--cds-font-weight-semibold);
+  line-height: var(--cds-line-height-normal);
+  color: var(--cds-text-primary);
+  margin: 0 0 var(--cds-spacing-04) 0;
+}
+
+.carbon-admin h5 {
+  font-size: var(--cds-font-size-04);
+  font-weight: var(--cds-font-weight-semibold);
+  line-height: var(--cds-line-height-normal);
+  color: var(--cds-text-primary);
+  margin: 0 0 var(--cds-spacing-04) 0;
+}
+
+.carbon-admin p {
+  font-size: var(--cds-font-size-02);
+  font-weight: var(--cds-font-weight-regular);
+  line-height: var(--cds-line-height-normal);
+  color: var(--cds-text-secondary);
+  margin: 0 0 var(--cds-spacing-04) 0;
+}
+
+.carbon-admin .helper-text {
+  font-size: var(--cds-font-size-01);
+  color: var(--cds-text-helper);
+  line-height: var(--cds-line-height-normal);
+}
+
+/* ============================================= */
+/* COLOR LOGIC - PURPOSEFUL & LIMITED           */
+/* ============================================= */
+
+/* Error State - RED ONLY for errors */
+.carbon-error {
+  color: var(--cds-support-error);
+  background-color: rgba(218, 30, 40, 0.1);
+  border-color: var(--cds-support-error);
+}
+
+.carbon-error-text {
+  color: var(--cds-support-error);
+}
+
+/* Success State - GREEN for success */
+.carbon-success {
+  color: var(--cds-support-success);
+  background-color: rgba(36, 161, 72, 0.1);
+  border-color: var(--cds-support-success);
+}
+
+.carbon-success-text {
+  color: var(--cds-support-success);
+}
+
+/* Warning State - YELLOW for warnings */
+.carbon-warning {
+  color: #000000;
+  background-color: rgba(241, 194, 27, 0.2);
+  border-color: var(--cds-support-warning);
+}
+
+.carbon-warning-text {
+  color: #8e6a00;
+}
+
+/* Info State - BLUE for information */
+.carbon-info {
+  color: var(--cds-support-info);
+  background-color: rgba(0, 67, 206, 0.1);
+  border-color: var(--cds-support-info);
+}
+
+.carbon-info-text {
+  color: var(--cds-support-info);
+}
+
+/* Primary Action - BLUE ONLY for primary actions */
+.carbon-action-primary {
+  background-color: var(--cds-interactive);
+  color: var(--cds-text-on-color);
+  border: none;
+}
+
+.carbon-action-primary:hover {
+  background-color: var(--cds-hover-primary);
+}
+
+.carbon-action-primary:active {
+  background-color: var(--cds-active-primary);
+}
+
+/* ============================================= */
+/* WHITESPACE - FUNCTIONAL BREATHING ROOM       */
+/* ============================================= */
+
+.carbon-section {
+  padding: var(--cds-spacing-07);
+  margin-bottom: var(--cds-spacing-06);
+}
+
+.carbon-section-tight {
+  padding: var(--cds-spacing-05);
+  margin-bottom: var(--cds-spacing-04);
+}
+
+.carbon-section-spacious {
+  padding: var(--cds-spacing-09);
+  margin-bottom: var(--cds-spacing-08);
+}
+
+/* Spacing Utilities */
+.carbon-mb-02 { margin-bottom: var(--cds-spacing-02); }
+.carbon-mb-03 { margin-bottom: var(--cds-spacing-03); }
+.carbon-mb-04 { margin-bottom: var(--cds-spacing-04); }
+.carbon-mb-05 { margin-bottom: var(--cds-spacing-05); }
+.carbon-mb-06 { margin-bottom: var(--cds-spacing-06); }
+.carbon-mb-07 { margin-bottom: var(--cds-spacing-07); }
+
+.carbon-mt-02 { margin-top: var(--cds-spacing-02); }
+.carbon-mt-03 { margin-top: var(--cds-spacing-03); }
+.carbon-mt-04 { margin-top: var(--cds-spacing-04); }
+.carbon-mt-05 { margin-top: var(--cds-spacing-05); }
+.carbon-mt-06 { margin-top: var(--cds-spacing-06); }
+.carbon-mt-07 { margin-top: var(--cds-spacing-07); }
+
+.carbon-p-03 { padding: var(--cds-spacing-03); }
+.carbon-p-04 { padding: var(--cds-spacing-04); }
+.carbon-p-05 { padding: var(--cds-spacing-05); }
+.carbon-p-06 { padding: var(--cds-spacing-06); }
+.carbon-p-07 { padding: var(--cds-spacing-07); }
+
+/* ============================================= */
+/* PROGRESSIVE DISCLOSURE PATTERNS              */
+/* ============================================= */
+
+.carbon-disclosure-section {
+  border: 1px solid var(--cds-border-subtle-00);
+  border-radius: 0;
+  background-color: var(--cds-layer-01);
+  margin-bottom: var(--cds-spacing-04);
+  overflow: hidden;
+  transition: all 0.2s cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+.carbon-disclosure-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--cds-spacing-05);
+  cursor: pointer;
+  background-color: var(--cds-layer-02);
+  border-bottom: 1px solid var(--cds-border-subtle-00);
+  transition: background-color 0.11s cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+.carbon-disclosure-header:hover {
+  background-color: var(--cds-hover-ui);
+}
+
+.carbon-disclosure-title {
+  font-size: var(--cds-font-size-03);
+  font-weight: var(--cds-font-weight-semibold);
+  color: var(--cds-text-primary);
+  margin: 0;
+}
+
+.carbon-disclosure-content {
+  padding: var(--cds-spacing-05);
+  background-color: var(--cds-layer-01);
+}
+
+.carbon-disclosure-content[data-state="closed"] {
+  display: none;
+}
+
+.carbon-disclosure-content[data-state="open"] {
+  display: block;
+  animation: disclosure-open 0.2s cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+@keyframes disclosure-open {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ============================================= */
+/* KPI TILES - STANDARDIZED HIERARCHY           */
+/* ============================================= */
+
+.carbon-kpi-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: var(--cds-spacing-05);
+  margin-bottom: var(--cds-spacing-07);
+}
+
+.carbon-kpi-tile {
+  background-color: var(--cds-layer-02);
+  border: 1px solid var(--cds-border-subtle-00);
+  padding: var(--cds-spacing-06);
+  border-radius: 0;
+  box-shadow: var(--cds-layer-depth-01);
+  transition: box-shadow 0.11s cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+.carbon-kpi-tile:hover {
+  box-shadow: var(--cds-layer-depth-02);
+}
+
+.carbon-kpi-label {
+  font-size: var(--cds-font-size-01);
+  font-weight: var(--cds-font-weight-regular);
+  color: var(--cds-text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: var(--cds-spacing-03);
+}
+
+.carbon-kpi-value {
+  font-size: var(--cds-font-size-08);
+  font-weight: var(--cds-font-weight-semibold);
+  color: var(--cds-text-primary);
+  line-height: var(--cds-line-height-tight);
+  margin-bottom: var(--cds-spacing-02);
+}
+
+.carbon-kpi-trend {
+  font-size: var(--cds-font-size-01);
+  font-weight: var(--cds-font-weight-regular);
+  display: flex;
+  align-items: center;
+  gap: var(--cds-spacing-02);
+}
+
+.carbon-kpi-trend.positive {
+  color: var(--cds-support-success);
+}
+
+.carbon-kpi-trend.negative {
+  color: var(--cds-support-error);
+}
+
+/* ============================================= */
+/* TABS - HIGH CONTRAST STATES                  */
+/* ============================================= */
+
+.carbon-tabs {
+  display: flex;
+  border-bottom: 2px solid var(--cds-border-subtle-00);
+  margin-bottom: var(--cds-spacing-06);
+}
+
+.carbon-tab {
+  padding: var(--cds-spacing-04) var(--cds-spacing-06);
+  font-size: var(--cds-font-size-02);
+  font-weight: var(--cds-font-weight-regular);
+  color: var(--cds-text-secondary);
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  cursor: pointer;
+  transition: all 0.11s cubic-bezier(0.2, 0, 0.38, 0.9);
+  margin-bottom: -2px;
+}
+
+.carbon-tab:hover {
+  background-color: var(--cds-hover-ui);
+  color: var(--cds-text-primary);
+}
+
+/* ACTIVE STATE - High Contrast */
+.carbon-tab[aria-selected="true"] {
+  color: var(--cds-text-primary);
+  font-weight: var(--cds-font-weight-semibold);
+  border-bottom-color: var(--cds-interactive);
+  background-color: transparent;
+}
+
+/* INACTIVE STATE - Clear Distinction */
+.carbon-tab[aria-selected="false"] {
+  color: var(--cds-text-secondary);
+  font-weight: var(--cds-font-weight-regular);
+  opacity: 0.75;
+}
+
+.carbon-tab:focus-visible {
+  outline: 2px solid var(--cds-focus);
+  outline-offset: 2px;
+}
+
+/* ============================================= */
+/* DATA TABLES - CLEAN & PROFESSIONAL           */
+/* ============================================= */
+
+.carbon-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--cds-layer-02);
+  border: 1px solid var(--cds-border-subtle-00);
+}
+
+.carbon-table thead {
+  background-color: var(--cds-layer-accent-01);
+  border-bottom: 2px solid var(--cds-border-strong-01);
+}
+
+.carbon-table th {
+  padding: var(--cds-spacing-04) var(--cds-spacing-05);
+  text-align: left;
+  font-size: var(--cds-font-size-01);
+  font-weight: var(--cds-font-weight-semibold);
+  color: var(--cds-text-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.carbon-table td {
+  padding: var(--cds-spacing-04) var(--cds-spacing-05);
+  font-size: var(--cds-font-size-02);
+  color: var(--cds-text-primary);
+  border-bottom: 1px solid var(--cds-border-subtle-00);
+}
+
+.carbon-table tbody tr:hover {
+  background-color: var(--cds-hover-ui);
+}
+
+.carbon-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* ============================================= */
+/* BUTTONS - CLEAR HIERARCHY                    */
+/* ============================================= */
+
+.carbon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--cds-spacing-03);
+  padding: var(--cds-spacing-04) var(--cds-spacing-05);
+  font-size: var(--cds-font-size-02);
+  font-weight: var(--cds-font-weight-regular);
+  font-family: var(--cds-font-family-sans);
+  line-height: 1;
+  border: none;
+  cursor: pointer;
+  transition: all 0.11s cubic-bezier(0.2, 0, 0.38, 0.9);
+  white-space: nowrap;
+}
+
+.carbon-btn-primary {
+  background-color: var(--cds-interactive);
+  color: var(--cds-text-on-color);
+}
+
+.carbon-btn-primary:hover {
+  background-color: var(--cds-hover-primary);
+}
+
+.carbon-btn-secondary {
+  background-color: transparent;
+  color: var(--cds-text-primary);
+  border: 1px solid var(--cds-border-strong-01);
+}
+
+.carbon-btn-secondary:hover {
+  background-color: var(--cds-hover-ui);
+}
+
+.carbon-btn-ghost {
+  background-color: transparent;
+  color: var(--cds-interactive);
+}
+
+.carbon-btn-ghost:hover {
+  background-color: var(--cds-hover-ui);
+}
+
+.carbon-btn-danger {
+  background-color: var(--cds-support-error);
+  color: var(--cds-text-on-color);
+}
+
+.carbon-btn-danger:hover {
+  background-color: #ba1b23;
+}
+
+/* ============================================= */
+/* FORMS - ACCESSIBLE & CLEAR                   */
+/* ============================================= */
+
+.carbon-form-group {
+  margin-bottom: var(--cds-spacing-06);
+}
+
+.carbon-label {
+  display: block;
+  font-size: var(--cds-font-size-01);
+  font-weight: var(--cds-font-weight-regular);
+  color: var(--cds-text-secondary);
+  margin-bottom: var(--cds-spacing-03);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.carbon-input {
+  width: 100%;
+  padding: var(--cds-spacing-04);
+  font-size: var(--cds-font-size-02);
+  font-family: var(--cds-font-family-sans);
+  color: var(--cds-text-primary);
+  background-color: var(--cds-field-01);
+  border: none;
+  border-bottom: 1px solid var(--cds-border-strong-01);
+  outline: none;
+  transition: all 0.11s cubic-bezier(0.2, 0, 0.38, 0.9);
+}
+
+.carbon-input:focus {
+  border-bottom-color: var(--cds-focus);
+  border-bottom-width: 2px;
+}
+
+.carbon-input:disabled {
+  background-color: var(--cds-field-01);
+  color: var(--cds-text-placeholder);
+  cursor: not-allowed;
+}
+
+/* ============================================= */
+/* ACCESSIBILITY - WCAG 2.1 AAA                 */
+/* ============================================= */
+
+/* Focus Indicators - High Visibility */
+*:focus-visible {
+  outline: 2px solid var(--cds-focus);
+  outline-offset: 2px;
+}
+
+/* Screen Reader Only Content */
+.carbon-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+/* Skip to Main Content Link */
+.carbon-skip-link {
+  position: absolute;
+  top: -40px;
+  left: 0;
+  background-color: var(--cds-interactive);
+  color: var(--cds-text-on-color);
+  padding: var(--cds-spacing-04);
+  z-index: 9999;
+  transition: top 0.2s ease;
+}
+
+.carbon-skip-link:focus {
+  top: 0;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  .carbon-admin {
+    --cds-border-subtle-00: #000000;
+    --cds-border-strong-01: #000000;
+  }
+  
+  .carbon-tab[aria-selected="true"] {
+    border-bottom-width: 4px;
+  }
+}
+
+/* Reduced Motion Support */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

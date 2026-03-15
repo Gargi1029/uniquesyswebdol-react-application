@@ -1,0 +1,44 @@
+{
+  "companyName": "Unique Broadband Systems",
+  "headquarters": {
+    "address": "123 Innovation Drive",
+    "city": "Barrie",
+    "province": "Ontario",
+    "postalCode": "L4N 9B5",
+    "country": "Canada"
+  },
+  "phone": {
+    "main": "+1 (705) 722-5683",
+    "tollFree": "1-800-123-4567"
+  },
+  "email": {
+    "general": "info@uniquesys.com",
+    "sales": "sales@uniquesys.com",
+    "support": "support@uniquesys.com",
+    "careers": "careers@uniquesys.com"
+  },
+  "hours": {
+    "weekdays": "Monday - Friday: 8:00 AM - 5:00 PM EST",
+    "weekend": "Closed on weekends and statutory holidays"
+  },
+  "departments": [
+    {
+      "name": "Sales",
+      "email": "sales@uniquesys.com",
+      "phone": "+1 (705) 722-5683",
+      "description": "Product inquiries and quotes"
+    },
+    {
+      "name": "Technical Support",
+      "email": "support@uniquesys.com",
+      "phone": "+1 (705) 722-5683",
+      "description": "Technical assistance and troubleshooting"
+    },
+    {
+      "name": "Human Resources",
+      "email": "careers@uniquesys.com",
+      "phone": "+1 (705) 722-5683",
+      "description": "Career opportunities and applications"
+    }
+  ]
+}

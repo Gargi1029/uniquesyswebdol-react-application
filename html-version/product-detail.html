@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waveguide Spacers and Shims - Unique Broadband Systems</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.157.0/build/three.module.js",
+        "three/addons/": "https://unpkg.com/three@0.157.0/examples/jsm/"
+      }
+    }
+  </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#0066cc',
+            accent: '#d4a800',
+            background: '#0a1628',
+            card: '#0f1f35',
+            border: '#1e3a5f',
+            muted: '#64748b',
+            secondary: '#162d4a'
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background-color: #0a1628; color: #f8fafc; }
+    .nav-link:hover { color: #0066cc; background-color: rgba(22, 45, 74, 0.5); }
+    .mobile-menu { display: none; }
+    .mobile-menu.active { display: block; }
+    #canvas-container { width: 100%; height: 320px; }
+    .thumbnail-btn:hover { border-color: #0066cc; }
+    .thumbnail-btn.active { border-color: #0066cc; }
+    select { appearance: none; background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3e%3cpath stroke='%236b7280' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3e%3c/svg%3e"); background-position: right 0.5rem center; background-repeat: no-repeat; background-size: 1.5em 1.5em; padding-right: 2.5rem; }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="bg-card border-b border-border">
+    <div class="bg-secondary/50 py-2">
+      <div class="container mx-auto flex flex-wrap items-center justify-between gap-2 px-4">
+        <div class="flex items-center gap-4">
+          <div class="flex items-center gap-2">
+            <img src="https://flagcdn.com/w40/ca.png" alt="Canadian Flag" class="w-6 h-4 rounded-sm">
+            <span class="text-xs text-muted">Canadian Made Advanced Technologies</span>
+          </div>
+          <span class="text-xs text-accent font-semibold">CAGE CODE: L0LD9</span>
+        </div>
+        <div class="flex items-center gap-4 text-xs">
+          <a href="tel:18776698533" class="flex items-center gap-1 text-muted hover:text-white">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+            Canada & USA 1-877-669-8533
+          </a>
+          <a href="mailto:sales@uniquesys.com" class="flex items-center gap-1 text-muted hover:text-primary">
+            <svg class="w-3 h-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+            sales@uniquesys.com
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="container mx-auto px-4">
+      <div class="flex items-center justify-between py-4">
+        <a href="index.html" class="flex items-center">
+          <img src="/images/ubs-logo-20white.png" alt="UBS Logo" class="h-12 w-auto">
+        </a>
+        <nav class="hidden lg:flex items-center gap-1">
+          <a href="index.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">HOME</a>
+          <a href="products.html" class="nav-link px-4 py-2 text-sm font-medium text-primary rounded transition-colors">PRODUCTS</a>
+          <a href="services.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">SERVICES</a>
+          <a href="about.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">ABOUT US</a>
+          <a href="contact.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">CONTACT US</a>
+          <a href="careers.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">CAREERS</a>
+          <a href="downloads.html" class="nav-link px-4 py-2 text-sm font-medium text-muted rounded transition-colors">DOWNLOADS</a>
+        </nav>
+        <button onclick="toggleMobileMenu()" class="lg:hidden p-2 text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+        </button>
+      </div>
+      <nav id="mobileMenu" class="mobile-menu lg:hidden py-4 border-t border-border">
+        <a href="index.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">HOME</a>
+        <a href="products.html" class="block px-4 py-3 text-sm font-medium text-primary">PRODUCTS</a>
+        <a href="services.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">SERVICES</a>
+        <a href="about.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">ABOUT US</a>
+        <a href="contact.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">CONTACT US</a>
+        <a href="careers.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">CAREERS</a>
+        <a href="downloads.html" class="block px-4 py-3 text-sm font-medium text-muted hover:text-primary">DOWNLOADS</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="py-4 bg-card border-b border-border">
+    <div class="container mx-auto px-4">
+      <div class="flex justify-between items-center">
+        <div>
+          <h1 class="text-2xl lg:text-3xl font-bold text-accent">Waveguide Spacers and Shims</h1>
+          <p class="text-muted">Series No: 108</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Breadcrumb -->
+  <div class="bg-background py-2 border-b border-border">
+    <div class="container mx-auto px-4">
+      <nav class="text-sm text-muted">
+        <a href="index.html" class="hover:text-primary">Home</a> / 
+        <a href="products.html" class="hover:text-primary">waveguide-index</a> / 
+        <span class="text-white">S108-Waveguide-Spacers-Shims</span>
+      </nav>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <section class="py-8">
+    <div class="container mx-auto px-4">
+      <!-- Part Description -->
+      <div class="mb-6">
+        <h2 class="text-xl font-bold mb-2">Part Description</h2>
+        <p class="text-accent">UBS offers waveguide spacers and shims as set out in the table below in Aluminum and Bronze</p>
+      </div>
+
+      <!-- Main Content Grid -->
+      <div class="grid lg:grid-cols-2 gap-8 mb-8">
+        <!-- Left Side - 3D Viewer -->
+        <div class="bg-secondary/20 rounded-lg border border-border p-4">
+          <div id="canvas-container" class="rounded-lg overflow-hidden bg-gradient-to-b from-secondary/50 to-secondary"></div>
+        </div>
+
+        <!-- Right Side - Image Carousel -->
+        <div class="bg-secondary/20 rounded-lg border border-border p-4">
+          <div class="text-center mb-2 text-sm text-muted">
+            <span id="imageCounter">1</span> / 4
+          </div>
+          <div class="relative h-72 flex items-center">
+            <button onclick="prevImage()" class="absolute left-0 z-10 p-2 bg-background/50 hover:bg-background/80 rounded-lg">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+            </button>
+            <div class="flex-1 h-full relative mx-12">
+              <img id="mainImage" src="/placeholder.svg?height=300&width=400" alt="Product view" class="w-full h-full object-contain">
+            </div>
+            <button onclick="nextImage()" class="absolute right-0 z-10 p-2 bg-background/50 hover:bg-background/80 rounded-lg">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Thumbnail Grid -->
+      <div class="mb-8 overflow-x-auto">
+        <div class="flex flex-wrap gap-2 justify-center p-4 bg-secondary/20 rounded-lg border border-border" id="thumbnailGrid">
+          <!-- Thumbnails will be generated by JavaScript -->
+        </div>
+      </div>
+
+      <!-- Part Number Display -->
+      <div class="bg-secondary/30 rounded-lg border border-border p-6 mb-8">
+        <h3 class="text-center font-bold mb-4 text-lg">PART NUMBER</h3>
+        <div class="flex flex-wrap items-center justify-center gap-2" id="partNumberDisplay">
+          <span class="text-xl font-mono">108 -</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center" id="pn-wg">90</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center" id="pn-mat">A</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center" id="pn-geo">C</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center" id="pn-len">004</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center">T1</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center" id="pn-fin">N</span>
+          <span class="px-3 py-1 bg-secondary rounded border border-border text-lg font-mono min-w-[50px] text-center text-accent" id="pn-paint">NP</span>
+        </div>
+      </div>
+
+      <!-- Configuration Options -->
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-4 mb-8">
+        <div class="space-y-2">
+          <label class="text-xs font-semibold text-accent uppercase block">Select WG Size</label>
+          <select id="wgSize" onchange="updateConfig()" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white">
+            <option value="90">WR90/WG16</option>
+            <option value="75">WR75/WG17</option>
+            <option value="62">WR62/WG18</option>
+            <option value="51">WR51/WG19</option>
+            <option value="42">WR42/WG20</option>
+            <option value="34">WR34/WG21</option>
+            <option value="28">WR28/WG22</option>
+          </select>
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-xs font-semibold text-accent uppercase block">Material</label>
+          <select id="material" onchange="updateConfig()" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white">
+            <option value="A">ALUMINUM</option>
+            <option value="B">BRONZE</option>
+          </select>
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-xs font-semibold text-accent uppercase block">Select Geometry</label>
+          <select id="geometry" onchange="updateConfig()" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white">
+            <option value="C">COVER</option>
+            <option value="G">GASKET</option>
+            <option value="S">SPACER</option>
+          </select>
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-xs font-semibold text-accent uppercase block">Length</label>
+          <input type="text" id="length" value="004" maxlength="4" onchange="updateConfig()" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white">
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-xs font-semibold text-accent uppercase block">Finish</label>
+          <select id="finish" onchange="updateConfig()" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white">
+            <option value="N">NICKEL</option>
+            <option value="G">GOLD</option>
+            <option value="S">SILVER</option>
+            <option value="X">NONE</option>
+          </select>
+        </div>
+
+        <div class="space-y-2">
+          <label class="text-xs font-semibold text-accent uppercase block">Paint</label>
+          <select id="paint" onchange="updateConfig()" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white">
+            <option value="NP">NONE</option>
+            <option value="BK">BLACK</option>
+            <option value="GY">GRAY</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- Description Box -->
+      <div class="bg-secondary/30 rounded-lg border border-border p-6 mb-8">
+        <h3 class="text-center font-bold mb-4 text-accent uppercase">Description</h3>
+        <p class="text-accent text-center" id="description">
+          Selected a Cover for a waveguide size WR90, made of ALUMINUM, with a flange geometry of COVER(C). Thickness of 004, with a NICKEL coating and no paint
+        </p>
+      </div>
+
+      <!-- Add to Cart Button -->
+      <div class="flex justify-center">
+        <button onclick="openOrderModal()" class="bg-primary hover:bg-primary/90 text-white px-12 py-3 rounded-lg font-medium flex items-center gap-2">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+          Add to Cart & Place Order
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Order Modal -->
+  <div id="orderModal" class="fixed inset-0 bg-black/50 hidden items-center justify-center z-50">
+    <div class="bg-card rounded-lg border border-border p-6 max-w-md w-full mx-4">
+      <div class="flex justify-between items-center mb-4">
+        <h3 class="text-xl font-bold">Request Quote</h3>
+        <button onclick="closeOrderModal()" class="text-muted hover:text-white">
+          <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
+      <div class="bg-secondary/50 rounded-lg p-4 mb-4">
+        <p class="text-sm text-muted mb-1">Part Number:</p>
+        <p class="font-mono font-bold" id="modalPartNumber">108-90-A-C-004-T1-N-NP</p>
+      </div>
+      <form class="space-y-4">
+        <div>
+          <label class="block text-sm font-medium mb-1">Company Name</label>
+          <input type="text" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white" placeholder="Your company name">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Email</label>
+          <input type="email" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white" placeholder="your@email.com">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Quantity</label>
+          <input type="number" class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white" value="1" min="1">
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1">Additional Notes</label>
+          <textarea class="w-full bg-secondary border border-border rounded-lg px-3 py-2 text-white h-24" placeholder="Any special requirements..."></textarea>
+        </div>
+        <button type="submit" class="w-full bg-primary hover:bg-primary/90 text-white py-3 rounded-lg font-medium">
+          Submit Quote Request
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-card border-t border-border">
+    <div class="container mx-auto px-4 py-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="space-y-4">
+          <img src="/images/ubs-logo-20white.png" alt="UBS Logo" class="h-10 w-auto">
+          <p class="text-sm text-muted">Unique Broadband Systems a DOL Technologies Inc. Company - Industry leader in customized digital transmission systems.</p>
+        </div>
+        <div>
+          <h3 class="font-semibold text-accent mb-4">Quick Links</h3>
+          <ul class="space-y-2">
+            <li><a href="index.html" class="text-sm text-muted hover:text-primary transition-colors">Home</a></li>
+            <li><a href="products.html" class="text-sm text-muted hover:text-primary transition-colors">Products</a></li>
+            <li><a href="services.html" class="text-sm text-muted hover:text-primary transition-colors">Services</a></li>
+            <li><a href="about.html" class="text-sm text-muted hover:text-primary transition-colors">About Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-accent mb-4">Products</h3>
+          <ul class="space-y-2">
+            <li><a href="products.html" class="text-sm text-muted hover:text-primary transition-colors">Rectangular Waveguide</a></li>
+            <li><a href="products.html" class="text-sm text-muted hover:text-primary transition-colors">Double Ridge</a></li>
+            <li><a href="products.html" class="text-sm text-muted hover:text-primary transition-colors">OEM PCA RF Electronics</a></li>
+            <li><a href="products.html" class="text-sm text-muted hover:text-primary transition-colors">Military</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="font-semibold text-accent mb-4">Contact Us</h3>
+          <ul class="space-y-3">
+            <li class="flex items-start gap-2 text-sm text-muted">
+              <svg class="w-4 h-4 mt-0.5 text-primary flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+              <span>230 Bayview Drive Unit 16 Barrie, ON L4N 4Y8</span>
+            </li>
+            <li><a href="tel:18776698533" class="flex items-center gap-2 text-sm text-muted hover:text-primary">
+              <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+              1-877-669-8533
+            </a></li>
+            <li><a href="mailto:sales@uniquesys.com" class="flex items-center gap-2 text-sm text-muted hover:text-primary">
+              <svg class="w-4 h-4 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+              sales@uniquesys.com
+            </a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="border-t border-border mt-8 pt-8 text-center">
+        <p class="text-sm text-muted">© 2026 Unique Broadband Systems a DOL Technologies Inc. Company. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+
+    // Image carousel
+    const productImages = [
+      '/placeholder.svg?height=300&width=400',
+      '/placeholder.svg?height=300&width=400',
+      '/placeholder.svg?height=300&width=400',
+      '/placeholder.svg?height=300&width=400'
+    ];
+    let currentImageIndex = 0;
+
+    window.prevImage = function() {
+      currentImageIndex = (currentImageIndex - 1 + productImages.length) % productImages.length;
+      updateImage();
+    };
+
+    window.nextImage = function() {
+      currentImageIndex = (currentImageIndex + 1) % productImages.length;
+      updateImage();
+    };
+
+    function updateImage() {
+      document.getElementById('mainImage').src = productImages[currentImageIndex];
+      document.getElementById('imageCounter').textContent = currentImageIndex + 1;
+    }
+
+    // Generate thumbnails
+    const thumbnailGrid = document.getElementById('thumbnailGrid');
+    for (let i = 0; i < 31; i++) {
+      const btn = document.createElement('button');
+      btn.className = 'thumbnail-btn w-10 h-10 rounded border border-border hover:border-primary transition-colors overflow-hidden bg-secondary/30';
+      btn.innerHTML = `<img src="${productImages[i % productImages.length]}" alt="Config ${i+1}" class="w-full h-full object-cover">`;
+      btn.onclick = () => {
+        currentImageIndex = i % productImages.length;
+        updateImage();
+      };
+      thumbnailGrid.appendChild(btn);
+    }
+
+    // Configuration
+    window.updateConfig = function() {
+      const wg = document.getElementById('wgSize').value;
+      const mat = document.getElementById('material').value;
+      const geo = document.getElementById('geometry').value;
+      const len = document.getElementById('length').value;
+      const fin = document.getElementById('finish').value;
+      const paint = document.getElementById('paint').value;
+
+      // Update part number display
+      document.getElementById('pn-wg').textContent = wg;
+      document.getElementById('pn-mat').textContent = mat;
+      document.getElementById('pn-geo').textContent = geo;
+      document.getElementById('pn-len').textContent = len;
+      document.getElementById('pn-fin').textContent = fin;
+      document.getElementById('pn-paint').textContent = paint;
+
+      // Update description
+      const geoNames = { C: 'Cover', G: 'Gasket', S: 'Spacer' };
+      const matNames = { A: 'ALUMINUM', B: 'BRONZE' };
+      const finNames = { N: 'NICKEL', G: 'GOLD', S: 'SILVER', X: 'NONE' };
+      const paintNames = { NP: 'no paint', BK: 'black paint', GY: 'gray paint' };
+
+      const desc = `Selected a ${geoNames[geo]} for a waveguide size WR${wg}, made of ${matNames[mat]}, with a flange geometry of ${geoNames[geo]}(${geo}). Thickness of ${len}, with a ${finNames[fin]} coating and ${paintNames[paint]}`;
+      document.getElementById('description').textContent = desc;
+
+      // Update 3D model
+      updateModel();
+      
+      // Update modal part number
+      document.getElementById('modalPartNumber').textContent = `108-${wg}-${mat}-${geo}-${len}-T1-${fin}-${paint}`;
+    };
+
+    // Order modal
+    window.openOrderModal = function() {
+      document.getElementById('orderModal').classList.remove('hidden');
+      document.getElementById('orderModal').classList.add('flex');
+    };
+
+    window.closeOrderModal = function() {
+      document.getElementById('orderModal').classList.add('hidden');
+      document.getElementById('orderModal').classList.remove('flex');
+    };
+
+    window.toggleMobileMenu = function() {
+      const menu = document.getElementById('mobileMenu');
+      menu.classList.toggle('active');
+    };
+
+    // Three.js 3D viewer
+    const container = document.getElementById('canvas-container');
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x162d4a);
+    
+    const camera = new THREE.PerspectiveCamera(75, container.clientWidth / container.clientHeight, 0.1, 1000);
+    camera.position.set(3, 2, 3);
+    
+    const renderer = new THREE.WebGLRenderer({ antialias: true });
+    renderer.setSize(container.clientWidth, container.clientHeight);
+    container.appendChild(renderer.domElement);
+    
+    const controls = new OrbitControls(camera, renderer.domElement);
+    controls.enableDamping = true;
+
+    // Lighting
+    const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+    scene.add(ambientLight);
+    const directionalLight = new THREE.DirectionalLight(0xffffff, 1);
+    directionalLight.position.set(10, 10, 5);
+    scene.add(directionalLight);
+
+    let currentMesh = null;
+
+    function updateModel() {
+      if (currentMesh) {
+        scene.remove(currentMesh);
+      }
+
+      const mat = document.getElementById('material').value;
+      const geo = document.getElementById('geometry').value;
+      const color = mat === 'A' ? 0xC0C0C0 : 0xCD7F32;
+      const material = new THREE.MeshStandardMaterial({ color, metalness: 0.8, roughness: 0.2 });
+      const darkMaterial = new THREE.MeshStandardMaterial({ color: 0x1a1a1a });
+
+      const group = new THREE.Group();
+
+      if (geo === 'C') {
+        // Cover - circular plate
+        const plate = new THREE.Mesh(new THREE.CylinderGeometry(1.5, 1.5, 0.1, 32), material);
+        plate.rotation.x = Math.PI / 2;
+        group.add(plate);
+
+        // Square cutout
+        const cutout = new THREE.Mesh(new THREE.BoxGeometry(0.8, 0.8, 0.12), darkMaterial);
+        cutout.position.y = 0.06;
+        cutout.rotation.x = Math.PI / 2;
+        group.add(cutout);
+
+        // Mounting holes
+        [0, 90, 180, 270].forEach(angle => {
+          const rad = (angle * Math.PI) / 180;
+          const hole = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 0.15, 16), darkMaterial);
+          hole.position.set(Math.cos(rad) * 1.2, 0.06, Math.sin(rad) * 1.2);
+          hole.rotation.x = Math.PI / 2;
+          group.add(hole);
+        });
+      } else {
+        // Spacer/Gasket - rectangular
+        const base = new THREE.Mesh(new THREE.BoxGeometry(2.5, 0.15, 1.5), material);
+        group.add(base);
+
+        // Center cutout
+        const cutout = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.2, 0.8), darkMaterial);
+        group.add(cutout);
+
+        // Mounting holes
+        [[-1, 0.5], [1, 0.5], [-1, -0.5], [1, -0.5]].forEach(([x, z]) => {
+          const hole = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.06, 0.2, 16), darkMaterial);
+          hole.position.set(x, 0, z);
+          hole.rotation.x = Math.PI / 2;
+          group.add(hole);
+        });
+      }
+
+      scene.add(group);
+      currentMesh = group;
+    }
+
+    updateModel();
+
+    function animate() {
+      requestAnimationFrame(animate);
+      controls.update();
+      renderer.render(scene, camera);
+    }
+    animate();
+
+    // Handle resize
+    window.addEventListener('resize', () => {
+      camera.aspect = container.clientWidth / container.clientHeight;
+      camera.updateProjectionMatrix();
+      renderer.setSize(container.clientWidth, container.clientHeight);
+    });
+  </script>
+</body>
+</html>

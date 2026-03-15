@@ -1,0 +1,47 @@
+[
+  {
+    "name": "Waveguides",
+    "slug": "waveguides",
+    "description": "Rectangular, Pressure Windows, Shorting Plates, Step Twist, Transitions, Twistable/Flexible...",
+    "image": "/images/categories/waveguides-category.jpg",
+    "id": "3d118741-c3fe-4a7b-a670-310f1f946f1b",
+    "createdAt": "2026-01-18T17:51:26.359Z",
+    "updatedAt": "2026-01-20T12:00:00.000Z"
+  },
+  {
+    "name": "Couplers",
+    "slug": "couplers",
+    "description": "Cross Guide, Dual Broadwall Directional, Loop Coupler, Power Samplers, Triple-Arm-Coaxial",
+    "image": "/images/categories/couplers-category.jpg",
+    "id": "126df0e1-e971-4e4b-93ae-d79eaa792e34",
+    "createdAt": "2026-01-18T17:51:26.382Z",
+    "updatedAt": "2026-01-20T12:00:00.000Z"
+  },
+  {
+    "name": "Splitter Combiners",
+    "slug": "splitters-combiners",
+    "description": "Hybrid Waveguide, L-Band, Quadrature Hybrid, Magic Tee, Non Isolated, Power Divider",
+    "image": "/images/categories/splitter-combiners-category.jpg",
+    "id": "0e26faa9-f2dd-4918-bea8-16f4331f4b02",
+    "createdAt": "2026-01-18T17:51:26.398Z",
+    "updatedAt": "2026-01-20T12:00:00.000Z"
+  },
+  {
+    "name": "Waveguide Terminations",
+    "slug": "terminations",
+    "description": "Silica Carbide, HP, LP, LPP, MP short, RAM, liquid cooled",
+    "image": "/images/categories/terminations-category.jpg",
+    "id": "1f5e2c4b-fee0-4ec2-b985-67ea775f9942",
+    "createdAt": "2026-01-18T17:51:26.406Z",
+    "updatedAt": "2026-01-20T12:00:00.000Z"
+  },
+  {
+    "name": "Arc Detectors",
+    "slug": "arc-detectors",
+    "description": "High-performance arc detection systems for waveguide protection",
+    "image": "/images/categories/arc-detectors-category.jpg",
+    "id": "8856bc67-80c6-469d-86ec-1954fb9f2331",
+    "createdAt": "2026-01-18T17:51:26.416Z",
+    "updatedAt": "2026-01-20T12:00:00.000Z"
+  }
+]

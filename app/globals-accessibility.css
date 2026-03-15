@@ -1,0 +1,312 @@
+/**
+ * WCAG 2.2 Level AA Accessibility Styles
+ * 
+ * These styles ensure the application meets accessibility standards
+ * Focus styles, skip links, screen reader utilities, and high contrast support
+ */
+
+/* Screen Reader Only - Hide visually but keep for screen readers */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border-width: 0;
+}
+
+.sr-only-focusable:focus,
+.sr-only-focusable:active {
+  position: static;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  clip: auto;
+  white-space: normal;
+}
+
+/* Skip Links - WCAG 2.2 Requirement */
+.skip-links {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  background: white;
+  padding: 0;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10000;
+  padding: 1rem 1.5rem;
+  background: #000;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  border-radius: 0 0 0.5rem 0;
+  transition: all 0.2s ease;
+}
+
+.skip-link:focus {
+  left: 0;
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Focus Visible - Enhanced keyboard navigation */
+*:focus-visible {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Remove default focus for mouse users */
+*:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* High contrast focus for interactive elements */
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Focus within for containers */
+.focus-within:focus-within {
+  outline: 2px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Minimum touch target size - WCAG 2.2.5.8 */
+button,
+a,
+input[type="checkbox"],
+input[type="radio"],
+select {
+  min-height: 44px;
+  min-width: 44px;
+  padding: 8px;
+}
+
+/* Exception for inline links */
+p a,
+li a {
+  min-height: auto;
+  min-width: auto;
+}
+
+/* High Contrast Mode Support */
+@media (prefers-contrast: high) {
+  * {
+    border-color: currentColor !important;
+  }
+
+  button,
+  a {
+    outline: 2px solid currentColor;
+  }
+}
+
+/* Reduced Motion - WCAG 2.3.3 */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Focus Trap for Modals */
+.focus-trap {
+  position: relative;
+}
+
+.focus-trap:focus {
+  outline: none;
+}
+
+/* Accessible Form Elements */
+input[aria-invalid="true"],
+select[aria-invalid="true"],
+textarea[aria-invalid="true"] {
+  border-color: #dc2626;
+  border-width: 2px;
+}
+
+/* Error Messages */
+[role="alert"],
+.error-message {
+  color: #dc2626;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem;
+  background: #fef2f2;
+  border: 2px solid #fecaca;
+  border-radius: 0.375rem;
+  margin-top: 0.5rem;
+}
+
+/* Success Messages */
+[role="status"][data-status="success"] {
+  color: #16a34a;
+  background: #f0fdf4;
+  border: 2px solid #86efac;
+}
+
+/* Loading States */
+[aria-busy="true"] {
+  opacity: 0.6;
+  pointer-events: none;
+}
+
+/* Landmark Regions Enhancement */
+[role="banner"],
+[role="navigation"],
+[role="main"],
+[role="complementary"],
+[role="contentinfo"] {
+  position: relative;
+}
+
+/* Visually indicate current page in navigation */
+[aria-current="page"] {
+  font-weight: 700;
+  position: relative;
+}
+
+[aria-current="page"]::after {
+  content: "";
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: currentColor;
+}
+
+/* Disabled State - Clearly indicate non-interactive */
+[disabled],
+[aria-disabled="true"] {
+  opacity: 0.5;
+  cursor: not-allowed;
+  pointer-events: none;
+}
+
+/* Expandable Sections - Clear indication */
+[aria-expanded="false"] > .expand-icon {
+  transform: rotate(0deg);
+}
+
+[aria-expanded="true"] > .expand-icon {
+  transform: rotate(180deg);
+}
+
+/* Table Accessibility */
+table caption {
+  padding: 0.75rem;
+  font-weight: 600;
+  text-align: left;
+}
+
+th[scope="col"],
+th[scope="row"] {
+  font-weight: 600;
+  background: hsl(var(--muted));
+}
+
+/* Progress Indicators */
+[role="progressbar"] {
+  position: relative;
+  height: 1rem;
+  background: hsl(var(--muted));
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+/* Live Regions */
+[aria-live="polite"],
+[aria-live="assertive"] {
+  position: relative;
+}
+
+/* Tooltip Accessibility */
+[role="tooltip"] {
+  position: absolute;
+  z-index: 10000;
+  padding: 0.5rem 0.75rem;
+  background: #1f2937;
+  color: white;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+  max-width: 250px;
+}
+
+/* Keyboard Navigation Indicators */
+.keyboard-nav-active *:focus {
+  outline: 3px solid #0066cc;
+  outline-offset: 2px;
+}
+
+/* Print Styles - WCAG 1.4.13 */
+@media print {
+  .skip-links,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  a[href]::after {
+    content: " (" attr(href) ")";
+  }
+
+  * {
+    background: white !important;
+    color: black !important;
+  }
+}
+
+/* Dark Mode Considerations */
+@media (prefers-color-scheme: dark) {
+  .skip-link {
+    background: #fff;
+    color: #000;
+  }
+
+  *:focus-visible {
+    outline-color: #60a5fa;
+  }
+}
+
+/* Language Direction Support */
+[dir="rtl"] {
+  direction: rtl;
+}
+
+[dir="ltr"] {
+  direction: ltr;
+}
+
+/* Text Spacing - WCAG 1.4.12 */
+.text-spacing-enhanced {
+  line-height: 1.5 !important;
+  letter-spacing: 0.12em !important;
+  word-spacing: 0.16em !important;
+}
+
+.text-spacing-enhanced p {
+  margin-bottom: 2em !important;
+}

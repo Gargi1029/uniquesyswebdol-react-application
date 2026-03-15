@@ -1,0 +1,25 @@
+{
+  "smtp": {
+    "host": "smtp.gmail.com",
+    "port": 587,
+    "secure": false,
+    "user": "uniquesys.web@gmail.com",
+    "password": ""
+  },
+  "recipients": {
+    "admin": "sinhaankur827@gmail.com",
+    "sales": "sales@uniquesys.com",
+    "support": "support@uniquesys.com",
+    "orders": "sinhaankur827@gmail.com"
+  },
+  "sender": {
+    "fromName": "Unique Broadband Systems",
+    "fromEmail": "uniquesys.web@gmail.com",
+    "replyTo": "sales@uniquesys.com"
+  },
+  "templates": {
+    "orderConfirmation": true,
+    "adminNotification": true,
+    "statusUpdate": true
+  }
+}
